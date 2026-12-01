@@ -28,6 +28,30 @@
     article > :last-child { margin-bottom: 0; }
     .skills { columns: 3 13rem; column-gap: 2rem; }
     li { break-inside: avoid; }
+    .tool-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr));
+      gap: .75rem;
+      list-style: none;
+      padding: 0;
+    }
+    .tool-grid li {
+      display: grid;
+      justify-items: center;
+      align-content: start;
+      gap: .55rem;
+      padding: .75rem .5rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      text-align: center;
+      font-size: .78rem;
+      line-height: 1.25;
+    }
+    .tool-grid img { display: block; width: 3.25rem; height: 3.25rem; border-radius: .35rem; }
+    @media print {
+      .tool-grid { grid-template-columns: repeat(6, 1fr); gap: .4rem; }
+      .tool-grid img { width: 2rem; height: 2rem; }
+    }
     @media print {
       :root { color-scheme: light; --bg: white; --surface: white; --text: #111; --muted: #333; --line: #aaa; --accent: #111; }
       main { width: auto; margin: 0; }
@@ -156,31 +180,31 @@
     </section>
     <section>
       <h2>Tools of Expertise</h2>
-      <ul class="skills">
-        <li>Visual Studio Code</li>
-        <li>Canva</li>
-        <li>Adobe Photoshop</li>
-        <li>Adobe Illustrator</li>
-        <li>CapCut</li>
-        <li>phpMyAdmin</li>
-        <li>React</li>
-        <li>Node.js</li>
-        <li>Zoom</li>
-        <li>Microsoft Teams</li>
-        <li>Meta</li>
-        <li>PDF</li>
-        <li>GitHub</li>
-        <li>Google</li>
-        <li>Adobe Premiere Pro</li>
-        <li>Shopify</li>
-        <li>JavaScript</li>
-        <li>CSS</li>
-        <li>HTML</li>
-        <li>Tailwind CSS</li>
-        <li>Google Chrome</li>
-        <li>Microsoft 365</li>
-        <li>Adobe Acrobat</li>
-        <li>Adobe Lightroom</li>
+      <ul class="tool-grid" role="list">
+        <li><img src="resume-tools/visual-studio-code.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Visual Studio Code</span></li>
+        <li><img src="resume-tools/canva.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Canva</span></li>
+        <li><img src="resume-tools/adobe-photoshop.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Adobe Photoshop</span></li>
+        <li><img src="resume-tools/adobe-illustrator.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Adobe Illustrator</span></li>
+        <li><img src="resume-tools/capcut.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>CapCut</span></li>
+        <li><img src="resume-tools/phpmyadmin.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>phpMyAdmin</span></li>
+        <li><img src="resume-tools/react.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>React</span></li>
+        <li><img src="resume-tools/node-js.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Node.js</span></li>
+        <li><img src="resume-tools/zoom.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Zoom</span></li>
+        <li><img src="resume-tools/microsoft-teams.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Microsoft Teams</span></li>
+        <li><img src="resume-tools/meta.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Meta</span></li>
+        <li><img src="resume-tools/pdf.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>PDF</span></li>
+        <li><img src="resume-tools/github.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>GitHub</span></li>
+        <li><img src="resume-tools/google.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Google</span></li>
+        <li><img src="resume-tools/adobe-premiere-pro.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Adobe Premiere Pro</span></li>
+        <li><img src="resume-tools/shopify.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Shopify</span></li>
+        <li><img src="resume-tools/javascript.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>JavaScript</span></li>
+        <li><img src="resume-tools/css.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>CSS</span></li>
+        <li><img src="resume-tools/html.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>HTML</span></li>
+        <li><img src="resume-tools/tailwind-css.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Tailwind CSS</span></li>
+        <li><img src="resume-tools/google-chrome.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Google Chrome</span></li>
+        <li><img src="resume-tools/microsoft-365.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Microsoft 365</span></li>
+        <li><img src="resume-tools/adobe-acrobat.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Adobe Acrobat</span></li>
+        <li><img src="resume-tools/adobe-lightroom.webp" width="154" height="154" alt="" loading="lazy" decoding="async"><span>Adobe Lightroom</span></li>
       </ul>
     </section>
     <section>
