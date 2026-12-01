@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowUpRight } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, FileText } from 'lucide-react'
 import { Link, useParams } from 'react-router'
 import { projects } from '../data/projects'
 import { usePage } from '../hooks/usePage'
@@ -19,9 +19,14 @@ function ProjectCaseStudy({ project, next }) {
       <p className="eyebrow section-label"><span /> {project.category} / {project.type}{project.concept && ' · Concept'}</p>
       <h1 className="page-title">{project.title}<span className="accent">.</span></h1>
       <p className="page-intro">{project.description}</p>
-      {project.liveUrl && (
-        <div className="case-actions">
-          <a className="button button-primary" href={project.liveUrl}>Visit live site <ArrowUpRight size={17} aria-hidden="true" /></a>
+      {(project.liveUrl || project.pdfUrl) && (
+        <div className="case-actions flex flex-wrap gap-3">
+          {project.liveUrl && (
+            <a className="button button-primary" href={project.liveUrl}>Visit live site <ArrowUpRight size={17} aria-hidden="true" /></a>
+          )}
+          {project.pdfUrl && (
+            <a className="button button-outline" href={project.pdfUrl}>View homepage PDF <FileText size={17} aria-hidden="true" /></a>
+          )}
         </div>
       )}
       <img className="case-image" src={project.image} alt={project.alt} width="900" height="610" fetchPriority="high" decoding="async" />
