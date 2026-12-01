@@ -4,23 +4,189 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Résumé — Gelo</title>
+  <meta name="description" content="Angelo Danque Garcia’s résumé, work experience, education, and skills.">
+  <title>Résumé — Angelo Danque Garcia</title>
   <style>
-    body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; background: #101010; color: #f5f5f0; font: 1rem/1.6 system-ui, sans-serif; }
-    a { color: #d4f478; }
-    h1 { line-height: 1; }
-    @media print { body { background: white; color: black; } a { color: black; } }
+    :root { color-scheme: dark; --bg: #101010; --surface: #1c1c1c; --text: #f5f5f0; --muted: #a1a1aa; --accent: #d4f478; --line: #363636; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.6 system-ui, sans-serif; }
+    main { width: min(calc(100% - 2.5rem), 55rem); margin: clamp(2rem, 6vw, 5rem) auto; }
+    a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    header { margin: 2rem 0; }
+    h1, h2, h3 { line-height: 1.12; letter-spacing: -.035em; }
+    h1 { margin: .4rem 0 .75rem; font-size: clamp(2.5rem, 8vw, 5rem); }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.5rem, 4vw, 2.2rem); }
+    h3 { margin: 0 0 .35rem; font-size: 1.18rem; }
+    p { margin: .4rem 0 .9rem; }
+    .eyebrow { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .intro, .meta { color: var(--muted); }
+    .contact { display: flex; gap: .5rem 1.1rem; flex-wrap: wrap; font-style: normal; }
+    main > section { border-top: 1px solid var(--line); padding: 1.75rem 0; }
+    article { padding: 1.2rem; background: var(--surface); border: 1px solid var(--line); }
+    article + article { margin-top: .8rem; }
+    article > :last-child { margin-bottom: 0; }
+    .skills { columns: 3 13rem; column-gap: 2rem; }
+    li { break-inside: avoid; }
+    @media print {
+      :root { color-scheme: light; --bg: white; --surface: white; --text: #111; --muted: #333; --line: #aaa; --accent: #111; }
+      main { width: auto; margin: 0; }
+      .back { display: none; }
+      article { break-inside: avoid; }
+      h2 { break-after: avoid; }
+    }
   </style>
 </head>
 <body>
   <main>
-    <a href="/">← Portfolio</a>
-    <h1>Gelo</h1>
-    <p>Creative Developer &amp; Digital Designer · Philippines</p>
-    <h2>Focus areas</h2>
-    <ul><li>Web development with React and WordPress</li><li>Graphic design for digital and print</li><li>Responsive email design and Klaviyo layouts</li></ul>
-    <p>This résumé placeholder is ready to replace with a completed résumé.</p>
-    <a href="https://github.com/gelo-dev">GitHub</a>
+    <a class="back" href="/">← Portfolio</a>
+    <header>
+      <p class="eyebrow">Curriculum Vitae</p>
+      <h1>Angelo Danque Garcia</h1>
+      <p class="intro">General and Executive Virtual Assistant · Social Media, Visual and UX Design, and Shopify Virtual Assistant</p>
+      <p><q>Success is not the destination, but the determination to continuously learn, adapt, and excel in the pursuit of your goals.</q></p>
+      <address class="contact" aria-label="Contact information">
+        <a href="mailto:garciaangelo110996@gmail.com">Email</a>
+        <a href="tel:+639948972988">Mobile</a>
+        <a href="https://wa.me/639948972988">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/angelo-garcia-9a9729320/">LinkedIn</a>
+        <a href="https://www.onlinejobs.ph/jobseekers/info/3950667">OnlineJobs.ph</a>
+        <a href="https://www.facebook.com/share/1AmFAyT7zo/">Facebook</a>
+        <a href="https://calendar.app.google/kQ2JunY3vroLwKcG8">Schedule a Google Meet</a>
+      </address>
+    </header>
+    <section>
+      <h2>Objective</h2>
+      <p>I am a dedicated professional with a strong foundation in Information Technology, e-commerce support, and web development. With hands-on experience as a Shopify Virtual Assistant and training in secure coding practices, I thrive on combining technical expertise with business handling skills to deliver efficient solutions. I excel in project management, customer support, and digital organization, turning challenges into opportunities for growth. My goal is to leverage analytical thinking, communication, and innovation to enhance productivity, foster collaboration, and make a meaningful impact in my next role.</p>
+    </section>
+    <section>
+      <h2>Mission</h2>
+      <p>I am driven by a passion for empowering businesses and communities through technology, e-commerce, and design. My mission is to apply expertise in Information Technology, Shopify management, and secure web development to deliver solutions that enhance efficiency and digital presence. I thrive on challenges that foster growth and innovation, and I am committed to creating inclusive environments that encourage collaboration and creativity. Ultimately, I aim to contribute to projects that achieve business success while positively impacting users, strengthening organizations, and advancing digital transformation.</p>
+    </section>
+    <section>
+      <h2>Goal</h2>
+      <p>I aim to harness my expertise in Information Technology, e-commerce, and web development within a dynamic environment where I can contribute to impactful projects that drive organizational success. I aspire to strengthen my skills in data analysis, project management, and secure digital practices, leading cross-functional teams to ensure seamless execution. My goal is to foster collaboration and creativity, enhancing customer engagement. I am committed to continuous learning and professional growth, with the ambition of advancing into a leadership role.</p>
+    </section>
+    <section>
+      <h2>Professional Work Experience</h2>
+      <article>
+        <h3>Administrative &amp; Systems Development Specialist</h3>
+        <p class="meta">House Research Development (Singapore) Pte. Ltd. · November 2017 – January 2025</p>
+        <p>House Research Development (Singapore) Pte. Ltd. is part of H.R.D.(S), a global housing research company that serves as a think tank and trades building materials for Japanese home builders. The company partners with over 100 manufacturing plants worldwide to develop, manufacture, import, and export housing facilities, interior materials, plywood, and stone, supporting production for about 7,000 houses annually.</p>
+        <p>I spent seven years at House Research Development (Singapore) Pte. Ltd., where I built a strong foundation in both administrative management and technical development. I began as office staff, managing daily operations, supporting team activities, and ensuring smooth workflow across departments. After five years, I was promoted to Chief Staff, where I oversaw office functions, coordinated projects, and guided colleagues to achieve organizational goals. In my final two years, I transitioned into a System Developer role, focusing on designing and improving software solutions that streamlined business processes. We successfully completed projects that enhanced efficiency and collaboration,</p>
+        <p>reflecting my adaptability, steady growth, and commitment to innovation.</p>
+      </article>
+      <article>
+        <h3>Creative Designer (Graphic &amp; UX/UI)</h3>
+        <p class="meta">CM’s Apparel · April 2019 – November 2019</p>
+        <p>At CM&#x27;s Apparel, a well-established apparel company known for its creative designs and customer focus, I was</p>
+        <p>responsible for managing the full design process for seasonal collections. I worked closely with different teams to ensure that each design reflected the brand&#x27;s vision and identity. My role involved creating original graphic designs and developing user-friendly interfaces to improve the online shopping experience. I applied responsive design principles to make the website easier to use across devices and led a rebranding project that refreshed the company’s overall image. To better understand customer needs, I organized focus groups and user testing sessions, using feedback to refine design concepts and align them with consumer preferences. Through these efforts, I helped strengthen the brand identity, improved collaboration across departments, and contributed to a more dynamic and creative design environment that supported both business goals and customer satisfaction.</p>
+      </article>
+      <article>
+        <h3>Customer Account Support Specialist</h3>
+        <p class="meta">iQor · April 2025 – March 2026</p>
+        <p>As a Customer Account Support Specialist, I provided back-office assistance to customers experiencing account access issues. My responsibilities included helping users reset forgotten passwords, troubleshooting login problems, and guiding them through secure account recovery processes. I worked closely with store representatives across the United States to coordinate solutions, ensuring that both customers and front-line staff received timely support. This collaboration allowed me to bridge technical troubleshooting with customer service, creating a smoother experience for users while supporting store operations. In this role, I communicated clearly with clients, explained solutions in simple terms, and ensured that all support requests were handled promptly and accurately. By combining technical knowledge with strong customer service skills, I contributed to a reliable support system that helped users regain access to their</p>
+        <p>accounts and continue using company services with confidence.</p>
+      </article>
+      <article>
+        <h3>Social Media Manager Virtual Assistant</h3>
+        <p class="meta">Kristina Pillerba · June 2020 – November 2020</p>
+        <p>I worked as a Social Media Manager Virtual Assistant for a small private e-commerce business specializing in home and tech products. The company focuses on offering innovative household and technology solutions online, requiring a strong digital presence to reach customers and build brand awareness.</p>
+        <p>In this role, I managed the company’s online presence and ensured consistent brand communication across multiple platforms. My responsibilities included creating, scheduling, and monitoring content to engage audiences and support marketing campaigns. I collaborated with teams to align social media strategies with business objectives, while also responding to customer inquiries to maintain strong relationships. Beyond campaign management, I edited videos and designed images to produce visually appealing content tailored to each platform, enhancing the overall digital experience. I organized and tracked performance data, providing insights to improve engagement and strengthen brand awareness. By combining creative design skills with organizational support, I contributed to a dynamic online</p>
+        <p>presence that fostered customer loyalty and supported business growth.</p>
+      </article>
+      <article>
+        <h3>Web Developer Virtual Assistant</h3>
+        <p class="meta">Aurelius Macababad · April 2021 – October 2021</p>
+        <p>I worked as a Web Developer on a project-based engagement for a private company specializing in automation solutions. The company focuses on creating digital tools that streamline communication and improve operational efficiency for businesses. My role was to design and implement a web application aimed at eliminating the use of fax by providing a modern, cloud-based solution. The project utilized a full stack approach, with the front end built in React and styled using Tailwind CSS to deliver a responsive and user-friendly interface. On the backend, I developed server logic and API integrations using Node.js and Express, ensuring smooth communication with the database. For data management, I worked with MySQL online databases, maintaining secure and reliable storage. I also implemented JWT (JSON Web Tokens) for authentication and bcrypt for password hashing, strengthening application security. Additionally, I gained hands-on experience with AWS Lambda, learning to upload and manage APIs. We successfully completed the project, delivering a scalable solution that improved efficiency and supported digital transformation.</p>
+      </article>
+      <article>
+        <h3>Shopify Operations &amp; Customer Support VA</h3>
+        <p class="meta">Justin Clarkson · September 2024 – January 2025</p>
+        <p>I worked as a Shopify Virtual Assistant for a private store owner, supporting the day-to-day management of their online business. My role focused on maintaining a professional digital presence and ensuring smooth operations across the Shopify platform. I was responsible for adding and updating product listings with accurate descriptions, images, and pricing, as well as organizing collections to improve customer navigation. I assisted with order processing, monitored inventory levels, and handled customer inquiries to build strong client relationships and ensure positive shopping experiences. In addition, I updated storefront content such as banners and menus, created discount codes, and supported marketing campaigns to drive engagement. I also generated simple sales and traffic reports, providing insights to help the store owner make informed decisions. Through this role, I developed strong skills in e-commerce management, customer support, and digital organization, contributing directly to operational efficiency and business growth while supporting the store owner&#x27;s vision.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <article>
+        <h3>Bachelor’s Degree in Information Technology</h3>
+        <p class="meta">Cavite State University · 2013–2017</p>
+        <p>I pursued a degree in Information Technology, where I gained a strong foundation in computer systems, programming, and digital solutions. My studies covered software development, database management, networking, and web technologies, equipping me with both technical and analytical skills. I learned to design and implement applications, manage data securely, and troubleshoot system issues effectively. The program also emphasized multimedia, allowing me to develop skills in video editing, graphic design, and digital content creation. This combination of IT and multimedia training strengthened my ability to deliver both technical solutions and creative outputs, preparing me to adapt to diverse digital environments.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Skills and Training</h2>
+      <ul class="skills">
+        <li>Communication Skills</li>
+        <li>Data Analysis</li>
+        <li>Project Management</li>
+        <li>Content Creation</li>
+        <li>Shopify Management</li>
+        <li>Research Skills</li>
+        <li>Adaptability</li>
+        <li>File Management</li>
+        <li>Digital Marketing Skills</li>
+        <li>Social Media Strategy</li>
+        <li>Email Management</li>
+        <li>Problem Solving</li>
+        <li>Graphic Design Basics</li>
+        <li>SEO Knowledge</li>
+        <li>Task Prioritization</li>
+        <li>Client Support</li>
+        <li>Budget Tracking</li>
+        <li>Content Scheduling</li>
+        <li>Customer Service</li>
+        <li>Calendar Coordination</li>
+        <li>Attention to Detail</li>
+        <li>UX Design Principles</li>
+        <li>Basic HTML Skills</li>
+        <li>Team Collaboration</li>
+        <li>Virtual Meeting Coordination</li>
+        <li>Technical Troubleshooting</li>
+        <li>Branding Strategies</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Training and Certifications</h2>
+      <article>
+        <h3>Fundamentals of Web Development and Security</h3>
+        <p class="meta">IT Skills Development Center · March 2019</p>
+        <p>Completed the Fundamentals of Web Development and Security training at the IT Skills Development Center, focusing on HTML, CSS, and JavaScript. Gained skills in building responsive web applications while applying cybersecurity best practices to protect user data. Learned secure coding techniques, identified common web vulnerabilities, and used Git for version control. This training strengthened my ability to develop efficient, secure websites and enhanced my readiness for future roles in web development and security.</p>
+      </article>
+    </section>
+    <section>
+      <h2>Tools of Expertise</h2>
+      <ul class="skills">
+        <li>Visual Studio Code</li>
+        <li>Canva</li>
+        <li>Adobe Photoshop</li>
+        <li>Adobe Illustrator</li>
+        <li>CapCut</li>
+        <li>phpMyAdmin</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Zoom</li>
+        <li>Microsoft Teams</li>
+        <li>Meta</li>
+        <li>PDF</li>
+        <li>GitHub</li>
+        <li>Google</li>
+        <li>Adobe Premiere Pro</li>
+        <li>Shopify</li>
+        <li>JavaScript</li>
+        <li>CSS</li>
+        <li>HTML</li>
+        <li>Tailwind CSS</li>
+        <li>Google Chrome</li>
+        <li>Microsoft 365</li>
+        <li>Adobe Acrobat</li>
+        <li>Adobe Lightroom</li>
+      </ul>
+    </section>
+    <section>
+      <h2>References</h2>
+      <p>Available upon request.</p>
+    </section>
   </main>
 </body>
 </html>
