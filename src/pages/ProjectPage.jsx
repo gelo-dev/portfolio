@@ -22,7 +22,7 @@ function ProjectCaseStudy({ project, next }) {
       {(project.liveUrl || project.pdfUrl) && (
         <div className="case-actions flex flex-wrap gap-3">
           {project.liveUrl && (
-            <a className="button button-primary" href={project.liveUrl}>Visit live site <ArrowUpRight size={17} aria-hidden="true" /></a>
+            <a className="button button-primary" href={project.liveUrl} target="_blank" rel="noopener noreferrer">Visit live site<span className="sr-only"> (opens in a new tab)</span> <ArrowUpRight size={17} aria-hidden="true" /></a>
           )}
           {project.pdfUrl && (
             <a className="button button-outline" href={project.pdfUrl}>View homepage PDF <FileText size={17} aria-hidden="true" /></a>
