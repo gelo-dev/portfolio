@@ -14,7 +14,7 @@ export const categories = ['Web Development', 'Graphic Design', 'Email Marketing
 export const projects = [
   {
     slug: 'gelo-xpress', title: 'Gelo Xpress', category: categories[0], type: 'E-commerce website',
-    image: geloXpress, alt: 'Gelo Xpress portfolio cover with a shopping cart illustration',
+    image: geloXpress, alt: 'Gelo Xpress wordmark and blue-and-orange brand logo',
     liveUrl: 'https://gelo-xpress.netlify.app/',
     description: 'My personal e-commerce website.',
     brief: 'Create a personal storefront for the web.',

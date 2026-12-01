@@ -1,8 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610">
-  <rect width="900" height="610" fill="#bccaee"/>
-  <rect x="39" y="39" width="822" height="532" fill="none" stroke="#1b2443" stroke-opacity=".35"/>
-  <g color="#1b2443" fill="#1b2443" transform="translate(12 35)"><path d="M590 171h180l-26 150H616zM585 171l-15-53h-48" fill="none" stroke="currentColor" stroke-width="11"/><circle cx="634" cy="351" r="11"/><circle cx="725" cy="351" r="11"/></g>
-  <text x="74" y="341" fill="#1b2443" font-family="Georgia, serif" font-size="68">Gelo Xpress</text>
-  <path d="M75 377h750" stroke="#1b2443" stroke-opacity=".35"/>
-  <text x="75" y="416" fill="#1b2443" font-family="monospace" letter-spacing="3" font-size="15">PERSONAL E-COMMERCE</text>
+  <rect width="900" height="610" fill="#fffdf8"/>
+  <rect x="38.5" y="38.5" width="823" height="533" rx="2" fill="none" stroke="#123da0" stroke-opacity=".22"/>
+  <path d="M39 489h822" stroke="#123da0" stroke-opacity=".22"/>
+  <path d="M39 489h144" stroke="#ff9900" stroke-width="4"/>
+
+  <!-- Vector redraw of the supplied blue-and-orange mark. -->
+  <g transform="translate(73 151) scale(.62)" fill="#073b9e" stroke="#ff9900" stroke-width="12" stroke-linejoin="round">
+    <path d="M33 17h329a13 13 0 0 1 13 13v72a12 12 0 0 1-12 12H177v117c0 22 13 36 37 36h46v99h-53C111 366 76 307 76 242V114H34a12 12 0 0 1-12-12V29a12 12 0 0 1 11-12Z"/>
+    <path d="M224 139h139a12 12 0 0 1 12 12v147h-89v-55h-62a17 17 0 0 1-17-17v-70a17 17 0 0 1 17-17Z"/>
+    <circle cx="297" cy="343" r="89"/>
+    <circle cx="297" cy="343" r="50" fill="none" stroke-width="10"/>
+  </g>
+
+  <text x="362" y="302" font-family="Arial, sans-serif" font-weight="900" font-size="76" letter-spacing="-3" fill="#073b9e">Gelo<tspan fill="#da6900">Xpress</tspan></text>
+  <path d="M367 326h416" stroke="#ff9900" stroke-width="4"/>
+  <text x="367" y="365" fill="#073b9e" font-family="monospace" font-size="16" letter-spacing="3">PERSONAL E-COMMERCE</text>
 </svg>
