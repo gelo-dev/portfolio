@@ -23,8 +23,9 @@ export const projects = [
   },
   {
     slug: 'little-e-creations', title: 'Little E Creations', category: categories[0], type: 'WordPress website',
-    image: littleECreations, alt: 'Little E Creations portfolio cover with a geometric illustration',
+    image: littleECreations, alt: 'Little E Creations homepage preview with a black-and-white photo booth hero and event photography',
     liveUrl: 'https://littleecreations.com/',
+    pdfUrl: '/project-files/little-e-creations-homepage.pdf',
     description: 'A website I designed in Figma and built from scratch in WordPress.',
     brief: 'Create a new website for Little E Creations.',
     approach: 'I designed the site in Figma, then used those designs to build the website in WordPress.',
