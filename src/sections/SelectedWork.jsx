@@ -1,0 +1,24 @@
+import { ArrowUpRight } from 'lucide-react'
+import { Link } from 'react-router'
+import { ProjectCard } from '../components/ProjectCard'
+import { Reveal } from '../components/Reveal'
+import { projects } from '../data/projects'
+
+export function SelectedWork() {
+  return (
+    <section id="work" tabIndex={-1} className="shell section work" aria-labelledby="work-title">
+      <div className="section-heading">
+        <div>
+          <p className="eyebrow section-label"><span /> Portfolio</p>
+          <h2 id="work-title">Selected work<span className="accent">.</span></h2>
+        </div>
+        <Link className="button button-outline" to="/projects">All projects <ArrowUpRight size={16} aria-hidden="true" /></Link>
+      </div>
+      <div className="project-grid selected-grid">
+        {projects.slice(0, 3).map((project, index) => (
+          <Reveal key={project.slug}><ProjectCard project={project} index={index} /></Reveal>
+        ))}
+      </div>
+    </section>
+  )
+}

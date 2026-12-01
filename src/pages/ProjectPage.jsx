@@ -1,0 +1,33 @@
+import { ArrowLeft, ArrowUpRight } from 'lucide-react'
+import { Link, useParams } from 'react-router'
+import { projects } from '../data/projects'
+import { usePage } from '../hooks/usePage'
+import { NotFoundPage } from './NotFoundPage'
+
+export function ProjectPage() {
+  const { slug } = useParams()
+  const index = projects.findIndex((project) => project.slug === slug)
+  if (index < 0) return <NotFoundPage />
+  return <ProjectCaseStudy project={projects[index]} next={projects[(index + 1) % projects.length]} />
+}
+
+function ProjectCaseStudy({ project, next }) {
+  usePage(`${project.title} — Gelo`, project.description)
+  return (
+    <article className="shell section page-section case-study">
+      <Link to="/projects" className="text-link"><ArrowLeft size={16} aria-hidden="true" /> All projects</Link>
+      <p className="eyebrow section-label"><span /> {project.category} / {project.type}</p>
+      <h1 className="page-title">{project.title}<span className="accent">.</span></h1>
+      <p className="page-intro">{project.description}</p>
+      <img className="case-image" src={project.image} alt={project.alt} width="900" height="610" fetchPriority="high" decoding="async" />
+      <div className="case-grid">
+        <section><h2>Brief</h2><p>{project.brief}</p></section>
+        <section><h2>Approach</h2><p>{project.approach}</p></section>
+        <section><h2>Deliverables</h2><ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul></section>
+      </div>
+      <Link className="next-project" to={`/projects/${next.slug}`}>
+        <div><p className="eyebrow">Next project</p><h2>{next.title}</h2></div><ArrowUpRight aria-hidden="true" />
+      </Link>
+    </article>
+  )
+}
