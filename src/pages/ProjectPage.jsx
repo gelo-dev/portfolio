@@ -16,9 +16,14 @@ function ProjectCaseStudy({ project, next }) {
   return (
     <article className="shell section page-section case-study">
       <Link to="/projects" className="text-link"><ArrowLeft size={16} aria-hidden="true" /> All projects</Link>
-      <p className="eyebrow section-label"><span /> {project.category} / {project.type}</p>
+      <p className="eyebrow section-label"><span /> {project.category} / {project.type}{project.concept && ' · Concept'}</p>
       <h1 className="page-title">{project.title}<span className="accent">.</span></h1>
       <p className="page-intro">{project.description}</p>
+      {project.liveUrl && (
+        <div className="case-actions">
+          <a className="button button-primary" href={project.liveUrl}>Visit live site <ArrowUpRight size={17} aria-hidden="true" /></a>
+        </div>
+      )}
       <img className="case-image" src={project.image} alt={project.alt} width="900" height="610" fetchPriority="high" decoding="async" />
       <div className="case-grid">
         <section><h2>Brief</h2><p>{project.brief}</p></section>

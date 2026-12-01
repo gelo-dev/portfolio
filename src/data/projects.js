@@ -1,3 +1,6 @@
+import geloXpress from '../assets/gelo-xpress.svg'
+import littleECreations from '../assets/little-e-creations.svg'
+import growthWizard from '../assets/growthwizard.svg'
 import stillroom from '../assets/stillroom.svg'
 import afterHours from '../assets/after-hours.svg'
 import fieldnotes from '../assets/fieldnotes.svg'
@@ -7,10 +10,37 @@ import sundaySend from '../assets/sunday-send.svg'
 
 export const categories = ['Web Development', 'Graphic Design', 'Email Marketing']
 
-// These are editable concept projects. Each slug becomes a case-study URL.
+// Published work appears first. Each slug becomes a case-study URL.
 export const projects = [
   {
-    slug: 'stillroom-studio', title: 'Stillroom Studio', category: categories[0], type: 'WordPress website',
+    slug: 'gelo-xpress', title: 'Gelo Xpress', category: categories[0], type: 'E-commerce website',
+    image: geloXpress, alt: 'Gelo Xpress portfolio cover with a shopping cart illustration',
+    liveUrl: 'https://gelo-xpress.netlify.app/',
+    description: 'My personal e-commerce website.',
+    brief: 'Create a personal storefront for the web.',
+    approach: 'I created the storefront and published it on Netlify.',
+    deliverables: ['E-commerce website', 'Live Netlify deployment'],
+  },
+  {
+    slug: 'little-e-creations', title: 'Little E Creations', category: categories[0], type: 'WordPress website',
+    image: littleECreations, alt: 'Little E Creations portfolio cover with a geometric illustration',
+    liveUrl: 'https://littleecreations.com/',
+    description: 'A website I designed in Figma and built from scratch in WordPress.',
+    brief: 'Create a new website for Little E Creations.',
+    approach: 'I designed the site in Figma, then used those designs to build the website in WordPress.',
+    deliverables: ['Figma website design', 'WordPress website'],
+  },
+  {
+    slug: 'growthwizard', title: 'GrowthWizard', category: categories[0], type: 'WordPress redesign',
+    image: growthWizard, alt: 'GrowthWizard portfolio cover with an ascending arrow illustration',
+    liveUrl: 'https://growthwizard.com/',
+    description: 'A website redesign I created in Figma and implemented in WordPress.',
+    brief: 'Redesign the existing GrowthWizard website.',
+    approach: 'I created the redesign in Figma and built the updated site in WordPress.',
+    deliverables: ['Figma redesign', 'WordPress implementation'],
+  },
+  {
+    slug: 'stillroom-studio', title: 'Stillroom Studio', category: categories[0], type: 'WordPress website', concept: true,
     image: stillroom, alt: 'Warm-toned Stillroom Studio homepage mockup with an arched architectural illustration',
     description: 'An editorial website concept for an interiors studio, built around a quieter way to browse its work.',
     brief: 'Create a home for an interiors portfolio that gives photography and project narratives equal room.',
@@ -18,7 +48,7 @@ export const projects = [
     deliverables: ['Homepage design', 'Project template', 'WordPress content model'],
   },
   {
-    slug: 'after-hours', title: 'After Hours', category: categories[1], type: 'Event branding',
+    slug: 'after-hours', title: 'After Hours', category: categories[1], type: 'Event branding', concept: true,
     image: afterHours, alt: 'Orange After Hours music poster with heavy black typography',
     description: 'An expressive visual identity concept for an independent music night.',
     brief: 'Create an identity that stays legible at poster scale and carries the same energy into social announcements.',
@@ -26,7 +56,7 @@ export const projects = [
     deliverables: ['Event identity', 'Poster artwork', 'Social announcement templates'],
   },
   {
-    slug: 'fieldnotes', title: 'Fieldnotes', category: categories[0], type: 'Web application',
+    slug: 'fieldnotes', title: 'Fieldnotes', category: categories[0], type: 'Web application', concept: true,
     image: fieldnotes, alt: 'Green project dashboard mockup with summary cards and a line chart',
     description: 'A dashboard concept for organizing project notes and seeing progress at a glance.',
     brief: 'Give a small creative team one place to review project activity and capture decisions.',
@@ -34,7 +64,7 @@ export const projects = [
     deliverables: ['Dashboard prototype', 'Component library', 'Responsive layouts'],
   },
   {
-    slug: 'common-ground', title: 'Common Ground', category: categories[1], type: 'Marketing creatives',
+    slug: 'common-ground', title: 'Common Ground', category: categories[1], type: 'Marketing creatives', concept: true,
     image: commonGround, alt: 'Yellow and cream Common Ground campaign mockups',
     description: 'A coordinated set of campaign assets for a concept community brand.',
     brief: 'Make one visual direction work across formats with very different proportions.',
@@ -42,7 +72,7 @@ export const projects = [
     deliverables: ['Campaign artwork', 'Social layouts', 'Print mockup'],
   },
   {
-    slug: 'frame-by-frame', title: 'Frame by Frame', category: categories[1], type: 'Photobooth mockups',
+    slug: 'frame-by-frame', title: 'Frame by Frame', category: categories[1], type: 'Photobooth mockups', concept: true,
     image: frameByFrame, alt: 'Two illustrated pink and plum photobooth strip layouts',
     description: 'A pair of photobooth strip templates designed around different event moods.',
     brief: 'Design keepsakes with space for event details and enough room for each photo to breathe.',
@@ -50,7 +80,7 @@ export const projects = [
     deliverables: ['Photo strip templates', 'Print mockups', 'Color variants'],
   },
   {
-    slug: 'sunday-send', title: 'Sunday Send', category: categories[2], type: 'Klaviyo email campaign',
+    slug: 'sunday-send', title: 'Sunday Send', category: categories[2], type: 'Klaviyo email campaign', concept: true,
     image: sundaySend, alt: 'Sunday Send email concept shown in a mobile mockup',
     description: 'A mobile-first Klaviyo campaign concept for a weekend editorial newsletter.',
     brief: 'Create a repeatable email that accommodates changing imagery, copy, and calls to action.',

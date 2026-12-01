@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610">
+  <rect width="900" height="610" fill="#d0dfae"/>
+  <rect x="39" y="39" width="822" height="532" fill="none" stroke="#273a2b" stroke-opacity=".35"/>
+  <g color="#273a2b" fill="#273a2b" transform="translate(12 35)"><path d="M583 323l59-65 47 37 83-123m-73 4 76-11 3 77" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="74" y="341" fill="#273a2b" font-family="Georgia, serif" font-size="68">GrowthWizard</text>
+  <path d="M75 377h750" stroke="#273a2b" stroke-opacity=".35"/>
+  <text x="75" y="416" fill="#273a2b" font-family="monospace" letter-spacing="3" font-size="15">FIGMA REDESIGN / WORDPRESS</text>
+</svg>

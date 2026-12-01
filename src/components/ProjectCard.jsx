@@ -10,7 +10,7 @@ export function ProjectCard({ project, index, eager = false }) {
       </div>
       <div className="project-caption">
         <div>
-          <p className="eyebrow">{project.category} <span> / </span> {project.type}</p>
+          <p className="eyebrow">{project.category} <span> / </span> {project.type}{project.concept && ' · Concept'}</p>
           <h3>{project.title}</h3>
         </div>
         <span className="round-arrow"><ArrowUpRight aria-hidden="true" size={20} /></span>

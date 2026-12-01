@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610">
+  <rect width="900" height="610" fill="#bccaee"/>
+  <rect x="39" y="39" width="822" height="532" fill="none" stroke="#1b2443" stroke-opacity=".35"/>
+  <g color="#1b2443" fill="#1b2443" transform="translate(12 35)"><path d="M590 171h180l-26 150H616zM585 171l-15-53h-48" fill="none" stroke="currentColor" stroke-width="11"/><circle cx="634" cy="351" r="11"/><circle cx="725" cy="351" r="11"/></g>
+  <text x="74" y="341" fill="#1b2443" font-family="Georgia, serif" font-size="68">Gelo Xpress</text>
+  <path d="M75 377h750" stroke="#1b2443" stroke-opacity=".35"/>
+  <text x="75" y="416" fill="#1b2443" font-family="monospace" letter-spacing="3" font-size="15">PERSONAL E-COMMERCE</text>
+</svg>

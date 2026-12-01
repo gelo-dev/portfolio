@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610">
+  <rect width="900" height="610" fill="#efd5c2"/>
+  <rect x="39" y="39" width="822" height="532" fill="none" stroke="#523326" stroke-opacity=".35"/>
+  <g color="#523326" fill="#523326" transform="translate(12 35)"><path d="M689 117v241m-120-121h240m-203-84 167 168m0-168L606 321" stroke="currentColor" stroke-width="3"/><circle cx="689" cy="237" r="91" fill="none" stroke="currentColor" stroke-width="3"/></g>
+  <text x="74" y="341" fill="#523326" font-family="Georgia, serif" font-size="68">Little E Creations</text>
+  <path d="M75 377h750" stroke="#523326" stroke-opacity=".35"/>
+  <text x="75" y="416" fill="#523326" font-family="monospace" letter-spacing="3" font-size="15">FIGMA / WORDPRESS</text>
+</svg>
