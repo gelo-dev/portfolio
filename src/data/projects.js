@@ -12,7 +12,7 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
-const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations,capitalize}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations,capitalize,canva-portfolio}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
 
 function projectDesigns(folder, items) {
   return items.map(([name, title]) => {
@@ -173,6 +173,78 @@ export const projects = [
         ]),
       },
     ],
+  },
+  {
+    slug: "jj-catering", title: "J&J Catering Service", category: categories[1], type: "Logo design",
+    image: projectExports["../assets/canva-portfolio/jj-catering-cover.webp"],
+    alt: "J&J Catering Service logo shown on an apron and a hang tag",
+    description: "I designed the official logo for J&J Catering Service.",
+    brief: "Translate the client’s catering concept into a recognizable mark for the business.",
+    approach: "I started with the theme provided by the client and developed a logo concept that could be applied to branded items. The portfolio mockups show it on an apron and hang tag.",
+    deliverables: ["Logo design", "Apron and hang-tag mockups"],
+    designGalleryTitle: 'Canva portfolio excerpts',
+    designPreviewHeight: 280,
+    designFiles: projectDesigns('canva-portfolio', [["page-5", "Logo and branded-item mockups"]]),
+  },
+  {
+    slug: "arlenes-closet", title: "Arlene’s Closet", category: categories[1], type: "Logo design",
+    image: projectExports["../assets/canva-portfolio/arlenes-closet-cover.webp"],
+    alt: "Arlene’s Closet logo shown on a storefront sign and shopping bag",
+    description: "I designed a minimalist logo for Arlene’s Closet and presented it in storefront and packaging mockups.",
+    brief: "Create a visual identity that suits the client’s business and preferred aesthetic.",
+    approach: "I used a restrained composition and presented the mark on a circular shop sign and shopping bag to show how it could work at different scales.",
+    deliverables: ["Logo design", "Storefront sign mockup", "Shopping bag mockup"],
+    designGalleryTitle: 'Canva portfolio excerpts',
+    designPreviewHeight: 280,
+    designFiles: projectDesigns('canva-portfolio', [["page-6", "Logo applications"]]),
+  },
+  {
+    slug: "sexual-health-social-graphics", title: "Sexual Health Awareness", category: categories[1], type: "Social media graphics",
+    image: projectExports["../assets/canva-portfolio/sexual-health-social-graphics-cover.webp"],
+    alt: "Sexual health advocacy graphic with bold gold lettering on burgundy",
+    description: "I designed social media graphics to introduce a client’s sexual health advocacy and make educational messages easy to scan.",
+    brief: "Create shareable posts that introduce the topic and invite readers to learn more.",
+    approach: "I paired short headlines with burgundy and gold typography and monochrome imagery. The examples use two hooks: an empowerment message and a “Did you know?” prompt.",
+    deliverables: ["Advocacy introduction graphic", "Educational social graphic"],
+    designGalleryTitle: 'Canva portfolio excerpts',
+    designPreviewHeight: 280,
+    designFiles: projectDesigns('canva-portfolio', [["page-7", "Advocacy introduction"], ["page-8", "Educational graphic"]]),
+  },
+  {
+    slug: "tinapay-ni-kabayan", title: "Tinapay ni Kabayan", category: categories[1], type: "Promotional poster",
+    image: projectExports["../assets/canva-portfolio/tinapay-ni-kabayan-cover.webp"],
+    alt: "Tinapay ni Kabayan opening promotion with bread photography and buy-one-get-one typography",
+    description: "I designed an opening promotion for Tinapay ni Kabayan, a bakeshop in General Trias, Cavite.",
+    brief: "Introduce the new shop and make its buy-one-get-one pandesal offer, opening hours, and location easy to find.",
+    approach: "I used bread photography, warm bakery colors, and oversized promotional lettering to give the offer priority while keeping the practical details visible.",
+    deliverables: ["Bakeshop opening poster"],
+    designGalleryTitle: 'Canva portfolio excerpts',
+    designPreviewHeight: 280,
+    designFiles: projectDesigns('canva-portfolio', [["page-9", "Promotional poster"]]),
+  },
+  {
+    slug: "digital-illustration", title: "Digital Illustration", category: categories[1], type: "Digital illustration",
+    image: projectExports["../assets/canva-portfolio/digital-illustration-cover.webp"],
+    alt: "Detailed colorful illustration of characters surrounding an oversized pencil",
+    description: "I created a detailed digital illustration that brings expressive characters, a large pencil, and geometric shapes into one composition.",
+    brief: "Develop a more detailed digital drawing and refine my illustration techniques.",
+    approach: "I used bold outlines and contrasting colors to separate overlapping characters and maintain a clear focal point in a dense composition.",
+    deliverables: ["Digital illustration", "Portfolio presentation layouts"],
+    designGalleryTitle: 'Canva portfolio excerpts',
+    designPreviewHeight: 280,
+    designFiles: projectDesigns('canva-portfolio', [["page-10", "Digital illustration introduction"], ["page-11", "Finished illustration"]]),
+  },
+  {
+    slug: "hand-drawn-illustration", title: "Hand-drawn Illustration", category: categories[1], type: "Traditional illustration",
+    image: projectExports["../assets/canva-portfolio/hand-drawn-illustration-cover.webp"],
+    alt: "Hand-drawn character illustration partly colored, surrounded by markers",
+    description: "A selection of my original hand-drawn illustrations, including anime-inspired work and character drawings.",
+    brief: "Show my traditional drawing practice alongside my commissioned work.",
+    approach: "I use pen linework and color to develop original artwork. The portfolio excerpts show drawings at different stages, including detailed outlines and colored pieces.",
+    deliverables: ["Traditional drawings", "Work-in-progress photographs"],
+    designGalleryTitle: 'Canva portfolio excerpts',
+    designPreviewHeight: 280,
+    designFiles: projectDesigns('canva-portfolio', [["page-12", "Drawing in progress"], ["page-13", "Selected drawings"]]),
   },
   {
     slug: 'stillroom-studio', title: 'Stillroom Studio', category: categories[0], type: 'WordPress website', concept: true,
