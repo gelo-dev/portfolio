@@ -185,6 +185,7 @@ export const projects = [
   },
   {
     slug: 'lbe-lighting', title: 'LBE Lighting', category: categories[2], type: 'Figma website redesign & email design',
+    additionalCategories: [categories[0]],
     image: lbeLighting, alt: 'Three LBE Lighting email designs in cream, olive, and gold',
     description: 'I designed a client-approved storefront redesign in Figma and 11 e-commerce emails for LBE Lighting (Light Bulbs Etc.), a home lighting retailer.',
     brief: 'Redesign how customers browse lighting, view product details, and manage their cart and account. Design email campaigns that support first orders, cart recovery, and seasonal promotions.',

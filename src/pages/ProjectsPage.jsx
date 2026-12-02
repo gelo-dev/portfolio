@@ -8,7 +8,9 @@ export function ProjectsPage() {
   const [params, setParams] = useSearchParams()
   const category = params.get('category')
   const active = categories.includes(category) ? category : 'All'
-  const visible = active === 'All' ? projects : projects.filter((project) => project.category === active)
+  const visible = active === 'All'
+    ? projects
+    : projects.filter((project) => project.category === active || project.additionalCategories?.includes(active))
 
   return (
     <section className="shell section page-section">
