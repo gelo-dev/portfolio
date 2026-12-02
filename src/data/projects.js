@@ -9,6 +9,18 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
+// Original exports are optional until the image files are supplied.
+const emailExports = import.meta.glob('../assets/cans-and-fans/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+const cansAndFansDesigns = [
+  ['abandoned-cart', 'Abandoned-cart reminder'],
+  ['welcome-offer', 'Welcome-offer reminder'],
+  ['post-purchase', 'Post-purchase support'],
+].flatMap(([name, title]) => {
+  const url = emailExports[`../assets/cans-and-fans/${name}.png`]
+  const preview = emailExports[`../assets/cans-and-fans/${name}.webp`]
+  return url ? [{ title, url, preview: preview ?? url }] : []
+})
+
 export const categories = ['Web Development', 'Graphic Design', 'Email Marketing']
 
 // Completed work appears first. Each slug becomes a case-study URL.
@@ -43,6 +55,7 @@ export const projects = [
   },
   {
     slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Lifecycle email design',
+    designFiles: cansAndFansDesigns,
     image: cansAndFans, alt: 'Illustrated preview of three Cans & Fans emails in a warm neutral palette',
     description: 'I designed three lifecycle emails for Cans & Fans, a retailer of lighting and fans.',
     brief: 'Support three points in the customer journey: an unfinished cart, a first-order offer about to expire, and an order already on its way.',
