@@ -46,16 +46,16 @@ a, button { -webkit-tap-highlight-color: transparent; }
   display: grid;
   grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
   align-items: center;
-  column-gap: clamp(1.5rem, 4vw, 4rem);
+  column-gap: clamp(1rem, 2.75vw, 3rem);
   padding-top: clamp(3.5rem, 7vw, 6.5rem);
 }
 .hero-copy { position: relative; isolation: isolate; }
 .hero-watermark {
   position: absolute;
   z-index: -1;
-  inset: 0 0 auto auto;
-  width: min(65%, 22rem);
-  height: 100%;
+  inset: -9% 0 auto auto;
+  width: min(75%, 27rem);
+  height: 118%;
   object-fit: contain;
   object-position: center;
   opacity: .065;
@@ -81,13 +81,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .button-dark:focus-visible { outline-color: var(--color-canvas); }
 .hero-art {
   width: 100%;
-  max-width: 27rem;
+  max-width: 31rem;
   justify-self: end;
-  padding: clamp(.8rem, 2vw, 1.5rem);
-  border: 1px solid var(--line);
-  background: var(--color-surface);
 }
-.hero-art img { display: block; width: 100%; height: auto; max-height: 30rem; object-fit: contain; }
+.hero-art img { display: block; width: 100%; height: auto; max-height: 37rem; object-fit: contain; }
 .hero-meta { grid-column: 1 / -1; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; border-top: 1px solid var(--line); margin-top: clamp(3.5rem, 7vw, 6rem); padding-block: 1rem; }
 .hero-meta > * { display: inline-flex; align-items: center; gap: .5rem; }
 .hero-meta svg { color: var(--color-lime); }
@@ -165,7 +162,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
   .nav a { padding: .65rem; }
   .nav .nav-contact { align-self: flex-start; }
   .hero { grid-template-columns: 1fr; padding-top: 3.3rem; }
-  .hero-art { justify-self: start; max-width: 20rem; margin-top: 2rem; }
+  .hero-art { justify-self: start; max-width: 24rem; margin-top: 2rem; }
   .hero-meta { margin-top: 1.5rem; }
   .selected-grid, .archive-grid, .profile-split, .skills-grid, .case-grid { grid-template-columns: 1fr; }
   .selected-grid > :last-child { grid-column: auto; }
