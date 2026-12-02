@@ -11,7 +11,7 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
-const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
 
 function projectDesigns(folder, items) {
   return items.map(([name, title]) => {
@@ -39,9 +39,18 @@ export const projects = [
     liveUrl: 'https://littleecreations.com/',
     pdfUrl: '/project-files/little-e-creations-homepage.pdf',
     description: 'A website I designed in Figma and built from scratch in WordPress.',
-    brief: 'Create a new website for Little E Creations.',
+    brief: 'Create a website that introduces Little E Creations, helps visitors explore photo booth experiences and packages, and gives them a path to book.',
     approach: 'I designed the site in Figma, then used those designs to build the website in WordPress.',
-    deliverables: ['Figma website design', 'WordPress website'],
+    deliverables: ['Figma website design', 'WordPress website', 'Homepage and six supporting page designs'],
+    designGalleryTitle: 'Additional website pages',
+    designFiles: projectDesigns('little-e-creations', [
+      ['experiences', 'Experiences'],
+      ['events', 'Events'],
+      ['packages', 'Packages'],
+      ['cities', 'Cities'],
+      ['about-us', 'About Us'],
+      ['booking', 'Booking'],
+    ]),
   },
   {
     slug: 'growthwizard', title: 'GrowthWizard', category: categories[0], type: 'WordPress redesign & Meta ads',
