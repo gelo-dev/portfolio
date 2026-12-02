@@ -91,20 +91,39 @@ export const projects = [
     ],
   },
   {
-    slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Lifecycle email design',
+    slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Promotional & lifecycle email design',
     designFiles: projectDesigns('cans-and-fans', [
       ['abandoned-cart', 'Abandoned-cart reminder'],
       ['welcome-offer', 'Welcome-offer reminder'],
       ['post-purchase', 'Post-purchase support'],
     ]),
     image: cansAndFans, alt: 'Illustrated preview of three Cans & Fans emails in a warm neutral palette',
-    description: 'I designed three lifecycle emails for Cans & Fans, a retailer of lighting and fans.',
+    description: 'I designed lifecycle emails and a pre–Memorial Day sale campaign for Cans & Fans, a retailer of lighting and fans.',
     brief: 'Support three points in the customer journey: an unfinished cart, a first-order offer about to expire, and an order already on its way.',
     approach: 'I used warm neutrals, lighting imagery, and bold headings to tie the series together. Each design gives readers one primary next step: return to their cart, shop before the offer expires, or contact the team for help.',
     deliverables: [
       'Abandoned-cart reminder featuring a final 16% off offer',
       'Welcome-offer reminder with a discount code and product recommendations',
       'Post-purchase support email with help for product questions and installation',
+      'Four pre–Memorial Day promotional emails',
+    ],
+    additionalDesignGalleries: [
+      {
+        title: 'Pre–Memorial Day sale',
+        description: 'I designed a four-email sequence for a 15% sitewide lighting and fans promotion. The first two emails announce the early sale and repeat the offer, the third emphasizes the deadline, and the fourth announces a four-day extension through the weekend. I used red and navy headlines, stars, and flag-inspired accents alongside the brand’s warm interior imagery to give the campaign a distinct seasonal look.',
+        files: [
+          ...projectDesigns('cans-and-fans', [
+            ['memorial-day-1', 'Early sale announcement'],
+            ['memorial-day-2', '15% sitewide offer reminder'],
+            ['memorial-day-3', 'Sale ends tonight'],
+          ]),
+          {
+            title: 'Weekend extension · PDF',
+            url: '/project-files/cans-and-fans-memorial-day-extension.pdf',
+            preview: projectExports['../assets/cans-and-fans/memorial-day-extension.webp'],
+          },
+        ],
+      },
     ],
   },
   {

@@ -54,7 +54,7 @@ function ProjectCaseStudy({ project, next }) {
                   <img className="h-auto w-full" src={preview} width="420" height={previewHeight} alt="" loading="lazy" decoding="async" />
                   <span className="flex items-center justify-between gap-2 p-3 text-sm font-semibold">
                     {title} <ArrowUpRight size={16} aria-hidden="true" />
-                    <span className="sr-only"> (view full-size image in a new tab)</span>
+                    <span className="sr-only"> (open original in a new tab)</span>
                   </span>
                 </a>
               </li>
