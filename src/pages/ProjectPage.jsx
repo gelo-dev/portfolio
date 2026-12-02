@@ -27,10 +27,13 @@ function ProjectCaseStudy({ project, next }) {
       <p className="eyebrow section-label"><span /> {project.category} / {project.type}{project.concept && ' · Concept'}</p>
       <h1 className="page-title">{project.title}<span className="accent">.</span></h1>
       <p className="page-intro">{project.description}</p>
-      {(project.liveUrl || project.pdfUrl) && (
+      {(project.liveUrl || project.repoUrl || project.pdfUrl) && (
         <div className="case-actions flex flex-wrap gap-3">
           {project.liveUrl && (
             <a className="button button-primary" href={project.liveUrl} target="_blank" rel="noopener noreferrer">Visit live site<span className="sr-only"> (opens in a new tab)</span> <ArrowUpRight size={17} aria-hidden="true" /></a>
+          )}
+          {project.repoUrl && (
+            <a className="button button-outline" href={project.repoUrl} target="_blank" rel="noopener noreferrer">View source on GitHub<span className="sr-only"> (opens in a new tab)</span> <ArrowUpRight size={17} aria-hidden="true" /></a>
           )}
           {project.pdfUrl && (
             <a className="button button-outline" href={project.pdfUrl}>{project.pdfLabel ?? 'View homepage PDF'} <FileText size={17} aria-hidden="true" /></a>
@@ -43,6 +46,19 @@ function ProjectCaseStudy({ project, next }) {
         <section><h2>Approach</h2><p>{project.approach}</p></section>
         <section><h2>Deliverables</h2><ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul></section>
       </div>
+      {project.techStack?.length > 0 && (
+        <section className="mb-10" aria-labelledby="tech-stack-title">
+          <h2 id="tech-stack-title">Tech stack</h2>
+          <dl className="mt-5 grid gap-4 sm:grid-cols-2">
+            {project.techStack.map(({ name, use }) => (
+              <div key={name} className="border border-[#2e2e2e] bg-surface p-4">
+                <dt className="font-semibold">{name}</dt>
+                <dd className="mt-1 leading-relaxed text-muted">{use}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
       {galleries.map(({ title, description, previewHeight = 560, files }, index) => (
         <section key={title} className="design-gallery mb-10" aria-labelledby={`design-files-title-${index}`}>
           <h2 id={`design-files-title-${index}`}>{title}</h2>
