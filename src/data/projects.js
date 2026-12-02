@@ -1,6 +1,7 @@
 import geloXpress from '../assets/gelo-xpress.svg'
 import littleECreations from '../assets/little-e-creations.svg'
 import growthWizard from '../assets/growthwizard.svg'
+import cansAndFans from '../assets/cans-and-fans-email.svg'
 import stillroom from '../assets/stillroom.svg'
 import afterHours from '../assets/after-hours.svg'
 import fieldnotes from '../assets/fieldnotes.svg'
@@ -10,7 +11,7 @@ import sundaySend from '../assets/sunday-send.svg'
 
 export const categories = ['Web Development', 'Graphic Design', 'Email Marketing']
 
-// Published work appears first. Each slug becomes a case-study URL.
+// Completed work appears first. Each slug becomes a case-study URL.
 export const projects = [
   {
     slug: 'gelo-xpress', title: 'Gelo Xpress', category: categories[0], type: 'E-commerce website',
@@ -39,6 +40,18 @@ export const projects = [
     brief: 'Redesign the existing GrowthWizard website.',
     approach: 'I created the redesign in Figma and built the updated site in WordPress.',
     deliverables: ['Figma redesign', 'WordPress implementation'],
+  },
+  {
+    slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Lifecycle email design',
+    image: cansAndFans, alt: 'Illustrated preview of three Cans & Fans emails in a warm neutral palette',
+    description: 'I designed three lifecycle emails for Cans & Fans, a retailer of lighting and fans.',
+    brief: 'Support three points in the customer journey: an unfinished cart, a first-order offer about to expire, and an order already on its way.',
+    approach: 'I used warm neutrals, lighting imagery, and bold headings to tie the series together. Each design gives readers one primary next step: return to their cart, shop before the offer expires, or contact the team for help.',
+    deliverables: [
+      'Abandoned-cart reminder featuring a final 16% off offer',
+      'Welcome-offer reminder with a discount code and product recommendations',
+      'Post-purchase support email with help for product questions and installation',
+    ],
   },
   {
     slug: 'stillroom-studio', title: 'Stillroom Studio', category: categories[0], type: 'WordPress website', concept: true,
