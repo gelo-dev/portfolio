@@ -56,15 +56,25 @@ export const projects = [
     brief: 'Create a website that introduces Little E Creations, helps visitors explore photo booth experiences and packages, and gives them a path to book.',
     approach: 'I designed the site in Figma, then used those designs to build the website in WordPress.',
     deliverables: ['Figma website design', 'WordPress website', 'Homepage and six supporting page designs'],
-    designGalleryTitle: 'Additional website pages',
-    designFiles: projectDesigns('little-e-creations', [
-      ['experiences', 'Experiences'],
-      ['events', 'Events'],
-      ['packages', 'Packages'],
-      ['cities', 'Cities'],
-      ['about-us', 'About Us'],
-      ['booking', 'Booking'],
-    ]),
+    websiteShowcase: {
+      eyebrow: 'Figma · WordPress',
+      title: 'Website design',
+      description: 'Explore the seven page designs I created in Figma before building the Little E Creations site in WordPress.',
+      highlights: [
+        { title: 'Home and About Us', detail: 'Introduce the photo booth brand and show how it helps guests capture and share memories.' },
+        { title: 'Experiences, Events, and Packages', detail: 'Help visitors explore booth options and compare packages for their event.' },
+        { title: 'Cities and Booking', detail: 'Show where the service is available and give visitors a clear path to booking.' },
+      ],
+      screens: [
+        ['home-showcase.webp', 'Home', 1100, 6390, 'Little E Creations homepage with a photo booth hero, service highlights, package comparisons, and an event gallery'],
+        ['experiences.png', 'Experiences', 1440, 5995, 'Experiences page showcasing Little E Creations photo booth options'],
+        ['events.png', 'Events', 1440, 4208, 'Events page showing photo booth options for different occasions'],
+        ['packages.png', 'Packages', 1440, 2947, 'Packages page with photo booth offerings and pricing'],
+        ['cities.png', 'Cities', 1440, 2139, 'Cities page showing the areas served by Little E Creations'],
+        ['about-us.png', 'About Us', 1440, 3797, 'About Us page introducing Little E Creations'],
+        ['booking.png', 'Booking', 1440, 2014, 'Booking page with the Little E Creations inquiry form'],
+      ].map(([filename, title, width, height, alt]) => ({ title, width, height, alt, image: projectExports[`../assets/little-e-creations/${filename}`] })),
+    },
   },
   {
     slug: 'growthwizard', title: 'GrowthWizard', category: categories[0], type: 'WordPress redesign & Meta ads',
@@ -180,7 +190,9 @@ export const projects = [
     brief: 'Redesign how customers browse lighting, view product details, and manage their cart and account. Design email campaigns that support first orders, cart recovery, and seasonal promotions.',
     approach: 'I used warm interior imagery, cream backgrounds, olive accents, and prominent calls to action across the collection. The sale emails use oversized offer lettering, while the welcome and cart emails lead with the offer or message relevant to that step.',
     deliverables: ['Eight Figma storefront screens', 'Three pre–Black Friday emails', 'Four cart recovery emails and an order thank-you', 'Three welcome-series emails'],
-    websiteRedesign: {
+    websiteShowcase: {
+      eyebrow: 'Figma · Client approved',
+      title: 'Website redesign',
       description: 'I built the approved redesign in Figma using reusable components and prototyped animations to show how the storefront would behave. Explore eight design exports covering product discovery, account access, and the shopping cart.',
       highlights: [
         { title: 'Reusable components', detail: 'Shared navigation, product cards, buttons, and form controls keep the storefront consistent across screens.' },
@@ -196,7 +208,7 @@ export const projects = [
         ['cart', 'Cart page', 1538, 'Shopping cart with item quantities and an order summary'],
         ['sign-in', 'Sign in', 1485, 'Account sign-in screen with an option to register'],
         ['register', 'Create account', 1720, 'Account registration form'],
-      ].map(([name, title, height, alt]) => ({ title, height, alt, image: lbeRedesignScreens[`../assets/lbe-site/${name}.webp`] })),
+      ].map(([name, title, height, alt]) => ({ title, width: 1458, height, alt, image: lbeRedesignScreens[`../assets/lbe-site/${name}.webp`] })),
     },
     additionalDesignGalleries: [
       {

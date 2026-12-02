@@ -10,23 +10,25 @@ export function Profile() {
   return (
     <>
       <section id="about" tabIndex={-1} className="shell section profile-split" aria-labelledby="about-title">
-        <div>
+        <Reveal>
           <p className="eyebrow section-label"><span /> About</p>
           <h2 id="about-title">Design meets <em>code.</em></h2>
-        </div>
+        </Reveal>
         <Reveal className="profile-copy">
           <p>{personal.about}</p>
           <a className="text-link" href={personal.resume}>View résumé <ArrowUpRight size={17} aria-hidden="true" /></a>
         </Reveal>
       </section>
       <section className="shell section" aria-labelledby="skills-title">
-        <p className="eyebrow section-label"><span /> Skills</p>
-        <h2 id="skills-title">What I do<span className="accent">.</span></h2>
+        <Reveal>
+          <p className="eyebrow section-label"><span /> Skills</p>
+          <h2 id="skills-title">What I do<span className="accent">.</span></h2>
+        </Reveal>
         <div className="skills-grid">
           {skills.map(({ title, tools }, index) => {
             const Icon = skillIcons[index]
             return (
-              <Reveal key={title} className="skill-card">
+              <Reveal key={title} className="skill-card" delay={index * 0.065}>
                 {Icon && <Icon aria-hidden="true" />}
                 <h3>{title}</h3>
                 <ul>{tools.map((tool) => <li key={tool}>{tool}</li>)}</ul>
@@ -36,10 +38,10 @@ export function Profile() {
         </div>
       </section>
       <section className="shell section profile-split" aria-labelledby="experience-title">
-        <div>
+        <Reveal>
           <p className="eyebrow section-label"><span /> Background</p>
           <h2 id="experience-title">Experience<span className="accent">.</span></h2>
-        </div>
+        </Reveal>
         <div className="experience">
           {experience.map(({ role, context, period, description }) => (
             <Reveal key={role} className="experience-row">

@@ -60,7 +60,7 @@ function ProjectCaseStudy({ project, next }) {
           </dl>
         </section>
       )}
-      {project.websiteRedesign && <WebsiteShowcase key={project.slug} redesign={project.websiteRedesign} />}
+      {project.websiteShowcase && <WebsiteShowcase key={project.slug} showcase={project.websiteShowcase} />}
       {galleries.map(({ title, description, previewHeight = 560, files }, index) => (
         <section key={title} className="design-gallery mb-10" aria-labelledby={`design-files-title-${index}`}>
           <h2 id={`design-files-title-${index}`}>{title}</h2>

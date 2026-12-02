@@ -7,16 +7,16 @@ import { projects } from '../data/projects'
 export function SelectedWork() {
   return (
     <section id="work" tabIndex={-1} className="shell section work" aria-labelledby="work-title">
-      <div className="section-heading">
+      <Reveal className="section-heading">
         <div>
           <p className="eyebrow section-label"><span /> Portfolio</p>
           <h2 id="work-title">Selected work<span className="accent">.</span></h2>
         </div>
         <Link className="button button-outline" to="/projects">All projects <ArrowUpRight size={16} aria-hidden="true" /></Link>
-      </div>
+      </Reveal>
       <div className="project-grid selected-grid">
         {projects.slice(0, 3).map((project, index) => (
-          <Reveal key={project.slug}><ProjectCard project={project} index={index} /></Reveal>
+          <Reveal key={project.slug} delay={index * 0.065}><ProjectCard project={project} index={index} /></Reveal>
         ))}
       </div>
     </section>
