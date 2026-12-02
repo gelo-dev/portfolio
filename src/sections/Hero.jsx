@@ -3,11 +3,16 @@ import { Link } from 'react-router'
 import orbital from '../assets/orbital.svg'
 import { personal } from '../data/personal'
 
+// Use the supplied artwork when it is present in the checkout.
+const illustrations = import.meta.glob('../assets/hero-art.png', { eager: true, query: '?url', import: 'default' })
+const heroArt = illustrations['../assets/hero-art.png'] ?? orbital
+
 export function Hero() {
   const [primaryRole, secondaryRole] = personal.role.split(' & ')
   return (
     <section className="hero shell" aria-labelledby="hero-title">
       <div className="hero-copy">
+        <img className="hero-watermark" src={heroArt} alt="" aria-hidden="true" />
         <p className="eyebrow hero-kicker"><span className="status-dot" /> Hello, I’m {personal.name}</p>
         <h1 id="hero-title">{primaryRole}{secondaryRole && <span>&amp; {secondaryRole}<span className="accent">.</span></span>}</h1>
         <p className="hero-tagline">{personal.tagline}</p>
@@ -18,9 +23,7 @@ export function Hero() {
         </div>
       </div>
       <div className="hero-art" aria-hidden="true">
-        <img src={orbital} alt="" width="480" height="480" fetchPriority="high" />
-        <span className="art-cross top-left">+</span><span className="art-cross top-right">+</span>
-        <span className="art-cross bottom-left">+</span><span className="art-cross bottom-right">+</span>
+        <img src={heroArt} alt="" width={heroArt === orbital ? 480 : 1440} height={heroArt === orbital ? 480 : 1715} fetchPriority="high" />
       </div>
       <div className="hero-meta eyebrow"><span><MapPin size={14} aria-hidden="true" /> Based in the {personal.location}</span><Link to="/#work">Scroll to explore <ArrowDown aria-hidden="true" size={14} /></Link></div>
     </section>
