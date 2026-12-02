@@ -13,6 +13,14 @@ export function ProjectPage() {
 
 function ProjectCaseStudy({ project, next }) {
   usePage(`${project.title} — Gelo`, project.description)
+  const galleries = [
+    {
+      title: project.designGalleryTitle ?? 'Original email designs',
+      previewHeight: project.designPreviewHeight ?? 560,
+      files: project.designFiles,
+    },
+    project.additionalDesignGallery,
+  ].filter((gallery) => gallery?.files?.length)
   return (
     <article className="shell section page-section case-study">
       <Link to="/projects" className="text-link"><ArrowLeft size={16} aria-hidden="true" /> All projects</Link>
@@ -35,14 +43,15 @@ function ProjectCaseStudy({ project, next }) {
         <section><h2>Approach</h2><p>{project.approach}</p></section>
         <section><h2>Deliverables</h2><ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul></section>
       </div>
-      {project.designFiles?.length > 0 && (
-        <section className="design-gallery mb-10" aria-labelledby="design-files-title">
-          <h2 id="design-files-title">{project.designGalleryTitle ?? 'Original email designs'}</h2>
+      {galleries.map(({ title, description, previewHeight, files }, index) => (
+        <section key={title} className="design-gallery mb-10" aria-labelledby={`design-files-title-${index}`}>
+          <h2 id={`design-files-title-${index}`}>{title}</h2>
+          {description && <p className="mt-3 max-w-3xl leading-relaxed text-muted">{description}</p>}
           <ul className="mt-5 grid list-none gap-4 sm:grid-cols-3">
-            {project.designFiles.map(({ title, url, preview }) => (
+            {files.map(({ title, url, preview }) => (
               <li key={title}>
                 <a className="block border border-[#2e2e2e] bg-surface" href={url} target="_blank" rel="noopener noreferrer">
-                  <img className="h-auto w-full" src={preview} width="420" height={project.designPreviewHeight ?? 560} alt="" loading="lazy" decoding="async" />
+                  <img className="h-auto w-full" src={preview} width="420" height={previewHeight} alt="" loading="lazy" decoding="async" />
                   <span className="flex items-center justify-between gap-2 p-3 text-sm font-semibold">
                     {title} <ArrowUpRight size={16} aria-hidden="true" />
                     <span className="sr-only"> (view full-size image in a new tab)</span>
@@ -52,7 +61,7 @@ function ProjectCaseStudy({ project, next }) {
             ))}
           </ul>
         </section>
-      )}
+      ))}
       <Link className="next-project" to={`/projects/${next.slug}`}>
         <div><p className="eyebrow">Next project</p><h2>{next.title}</h2></div><ArrowUpRight aria-hidden="true" />
       </Link>
