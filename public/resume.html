@@ -17,11 +17,8 @@
       position: relative;
       isolation: isolate;
       display: grid;
-      grid-template-columns: minmax(0, 1fr) clamp(8rem, 20vw, 13rem);
-      align-items: center;
-      gap: clamp(1.25rem, 4vw, 2.75rem);
+      grid-template-columns: minmax(0, 1fr) minmax(11rem, 35%);
       margin: 2rem 0;
-      padding: clamp(1rem, 4vw, 2.5rem);
       overflow: hidden;
       background: var(--surface);
       border: 1px solid var(--line);
@@ -35,16 +32,19 @@
       filter: grayscale(1);
       opacity: .055;
     }
+    .resume-header-copy { padding: clamp(1rem, 4vw, 2.5rem); }
+    .resume-portrait-frame { position: relative; min-height: 0; }
     .resume-portrait {
-      display: block;
+      position: absolute;
+      inset: 0;
       width: 100%;
-      height: auto;
-      border: 1px solid var(--line);
-      border-radius: .35rem;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 25%;
     }
-    @media (max-width: 39rem) {
+    @media screen and (max-width: 39rem) {
       .resume-header { grid-template-columns: minmax(0, 1fr); }
-      .resume-portrait { width: min(8rem, 100%); grid-row: 1; }
+      .resume-portrait-frame { grid-row: 1; aspect-ratio: 4 / 3; }
     }
     h1, h2, h3 { line-height: 1.12; letter-spacing: -.035em; }
     h1 { margin: .4rem 0 .75rem; font-size: clamp(2.5rem, 8vw, 5rem); }
@@ -100,7 +100,7 @@
       .back { display: none; }
       .resume-header { grid-template-columns: minmax(0, 1fr) 7rem; margin: 0 0 1rem; break-inside: avoid; }
       .resume-header::before { display: none; }
-      .resume-portrait { grid-row: auto; }
+      .resume-portrait { object-fit: contain; }
       article { break-inside: avoid; }
       h2 { break-after: avoid; }
     }
@@ -110,7 +110,7 @@
   <main>
     <a class="back" href="/">← Portfolio</a>
     <header class="resume-header">
-      <div>
+      <div class="resume-header-copy">
         <p class="eyebrow">Curriculum Vitae</p>
         <h1>Angelo Danque Garcia</h1>
         <p class="intro">General and Executive Virtual Assistant · Social Media, Visual and UX Design, and Shopify Virtual Assistant</p>
@@ -125,7 +125,9 @@
           <a href="https://calendar.app.google/kQ2JunY3vroLwKcG8">Schedule a Google Meet</a>
         </address>
       </div>
-      <img class="resume-portrait" src="resume-portrait.webp" width="640" height="640" alt="Portrait of Angelo Danque Garcia" decoding="async">
+      <div class="resume-portrait-frame">
+        <img class="resume-portrait" src="resume-office-portrait.webp" width="1024" height="1024" alt="Portrait of Angelo Danque Garcia" decoding="async">
+      </div>
     </header>
     <section>
       <h2>Objective</h2>
