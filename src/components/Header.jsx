@@ -16,7 +16,7 @@ export function Header() {
       }
     }}>
       <div className="shell header-inner">
-        <Link to="/" className="wordmark" aria-label="Gelo home"><span className="brand-mark" aria-hidden="true">g</span>gelo<span className="accent">.</span></Link>
+        <Link to="/" className="wordmark" aria-label="Gelo home"><span className="brand-mark" aria-hidden="true">G</span>gelo<span className="accent">.</span></Link>
         <button type="button" className="menu-toggle" ref={toggle} aria-expanded={open} aria-controls="main-nav" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
