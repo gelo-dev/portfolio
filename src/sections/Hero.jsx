@@ -1,11 +1,7 @@
 import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react'
 import { Link } from 'react-router'
-import orbital from '../assets/orbital.svg'
+import heroArt from '../assets/hero-art.webp'
 import { personal } from '../data/personal'
-
-// Use the supplied artwork when it is present in the checkout.
-const illustrations = import.meta.glob('../assets/hero-art.png', { eager: true, query: '?url', import: 'default' })
-const heroArt = illustrations['../assets/hero-art.png'] ?? orbital
 
 export function Hero() {
   const [primaryRole, secondaryRole] = personal.role.split(' & ')
@@ -23,7 +19,7 @@ export function Hero() {
         </div>
       </div>
       <div className="hero-art" aria-hidden="true">
-        <img src={heroArt} alt="" width={heroArt === orbital ? 480 : 1440} height={heroArt === orbital ? 480 : 1715} fetchPriority="high" />
+        <img src={heroArt} alt="" width="873" height="1040" fetchPriority="high" />
       </div>
       <div className="hero-meta eyebrow"><span><MapPin size={14} aria-hidden="true" /> Based in the {personal.location}</span><Link to="/#work">Scroll to explore <ArrowDown aria-hidden="true" size={14} /></Link></div>
     </section>
