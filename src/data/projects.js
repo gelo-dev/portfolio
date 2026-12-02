@@ -109,16 +109,38 @@ export const projects = [
   },
   {
     slug: 'landscape-lighting-experts', title: 'Landscape Lighting Experts', category: categories[2], type: 'Lifecycle email design',
-    image: landscapeLighting, alt: 'Three original Landscape Lighting Experts email designs displayed side by side',
-    description: 'I designed three e-commerce emails for Landscape Lighting Experts, an outdoor lighting retailer.',
-    brief: 'Design messages for shoppers with items in their cart, first-time customers, and customers who need product help.',
-    approach: 'Each email gives readers a clear reason to act. The promotional designs lead with the offer, while the product-help email makes it easy to reach out for support.',
-    deliverables: ['Cart reminder offering 11% off', 'Final reminder for 16% off a first order', 'Product-help email'],
-    designFiles: projectDesigns('landscape-lighting-experts', [
-      ['cart-offer', '11% off cart reminder'],
-      ['welcome-offer', '16% off first-order reminder'],
-      ['product-help', 'Product help'],
-    ]),
+    image: landscapeLighting, alt: 'Landscape Lighting Experts welcome, cart offer, and product support emails',
+    description: 'I designed a 10-email collection for Landscape Lighting Experts, an outdoor lighting retailer. The designs cover first orders, abandoned carts, and post-purchase support.',
+    brief: 'Give new shoppers a reason to place their first order, remind returning shoppers about items in their carts, and help customers after checkout.',
+    approach: 'I used outdoor lighting photography, deep green accents, and repeated shopping and contact buttons across the series. Offer-led designs emphasize the discount and deadline, while post-purchase messages use a more reassuring tone.',
+    deliverables: ['Three welcome emails', 'Four abandoned-cart emails', 'Three post-purchase emails'],
+    additionalDesignGalleries: [
+      {
+        title: 'Welcome series',
+        description: 'The series introduces an 11% first-order offer, raises it to 16%, and closes with a final reminder.',
+        files: projectDesigns('landscape-lighting-experts', [
+          ['welcome-first-order', 'Welcome and 11% first-order offer'],
+          ['welcome-increased-offer', 'First-order offer increased to 16%'],
+          ['welcome-offer', 'Final first-order reminder'],
+        ]),
+      },
+      {
+        title: 'Cart recovery',
+        description: 'The sequence starts with a cart reminder, follows with 11% and 16% offers, and ends with a last-chance message.',
+        files: projectDesigns('landscape-lighting-experts', [
+          ['cart-reminder', 'Cart reminder'], ['cart-offer', '11% off your cart'],
+          ['cart-increased-offer', '16% off your cart'], ['cart-final-reminder', 'Final cart reminder'],
+        ]),
+      },
+      {
+        title: 'Post-purchase and support',
+        description: 'Two distinct thank-you designs acknowledge the order and follow up after confirmation. The product-help email gives customers a way to contact the lighting team.',
+        files: projectDesigns('landscape-lighting-experts', [
+          ['order-thank-you', 'Order thank-you'], ['order-confirmation-follow-up', 'Order confirmation follow-up'],
+          ['product-help', 'Product help'],
+        ]),
+      },
+    ],
   },
   {
     slug: 'lbe-lighting', title: 'LBE Lighting', category: categories[2], type: 'Promotional & lifecycle email design',
