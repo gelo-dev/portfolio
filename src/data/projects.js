@@ -2,6 +2,7 @@ import geloXpress from '../assets/gelo-xpress.svg'
 import littleECreations from '../assets/little-e-creations.svg'
 import growthWizard from '../assets/growthwizard.svg'
 import cansAndFans from '../assets/cans-and-fans-email.svg'
+import landscapeLighting from '../assets/landscape-lighting-experts-cover.webp'
 import stillroom from '../assets/stillroom.svg'
 import afterHours from '../assets/after-hours.svg'
 import fieldnotes from '../assets/fieldnotes.svg'
@@ -9,17 +10,14 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
-// Original exports are optional until the image files are supplied.
-const emailExports = import.meta.glob('../assets/cans-and-fans/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
-const cansAndFansDesigns = [
-  ['abandoned-cart', 'Abandoned-cart reminder'],
-  ['welcome-offer', 'Welcome-offer reminder'],
-  ['post-purchase', 'Post-purchase support'],
-].flatMap(([name, title]) => {
-  const url = emailExports[`../assets/cans-and-fans/${name}.png`]
-  const preview = emailExports[`../assets/cans-and-fans/${name}.webp`]
-  return url ? [{ title, url, preview: preview ?? url }] : []
-})
+const emailExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+
+function emailDesigns(folder, items) {
+  return items.map(([name, title]) => {
+    const path = `../assets/${folder}/${name}`
+    return { title, url: emailExports[`${path}.png`], preview: emailExports[`${path}.webp`] }
+  })
+}
 
 export const categories = ['Web Development', 'Graphic Design', 'Email Marketing']
 
@@ -55,7 +53,11 @@ export const projects = [
   },
   {
     slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Lifecycle email design',
-    designFiles: cansAndFansDesigns,
+    designFiles: emailDesigns('cans-and-fans', [
+      ['abandoned-cart', 'Abandoned-cart reminder'],
+      ['welcome-offer', 'Welcome-offer reminder'],
+      ['post-purchase', 'Post-purchase support'],
+    ]),
     image: cansAndFans, alt: 'Illustrated preview of three Cans & Fans emails in a warm neutral palette',
     description: 'I designed three lifecycle emails for Cans & Fans, a retailer of lighting and fans.',
     brief: 'Support three points in the customer journey: an unfinished cart, a first-order offer about to expire, and an order already on its way.',
@@ -65,6 +67,19 @@ export const projects = [
       'Welcome-offer reminder with a discount code and product recommendations',
       'Post-purchase support email with help for product questions and installation',
     ],
+  },
+  {
+    slug: 'landscape-lighting-experts', title: 'Landscape Lighting Experts', category: categories[2], type: 'Lifecycle email design',
+    image: landscapeLighting, alt: 'Three original Landscape Lighting Experts email designs displayed side by side',
+    description: 'I designed three e-commerce emails for Landscape Lighting Experts, an outdoor lighting retailer.',
+    brief: 'Design messages for shoppers with items in their cart, first-time customers, and customers who need product help.',
+    approach: 'Each email gives readers a clear reason to act. The promotional designs lead with the offer, while the product-help email makes it easy to reach out for support.',
+    deliverables: ['Cart reminder offering 11% off', 'Final reminder for 16% off a first order', 'Product-help email'],
+    designFiles: emailDesigns('landscape-lighting-experts', [
+      ['cart-offer', '11% off cart reminder'],
+      ['welcome-offer', '16% off first-order reminder'],
+      ['product-help', 'Product help'],
+    ]),
   },
   {
     slug: 'stillroom-studio', title: 'Stillroom Studio', category: categories[0], type: 'WordPress website', concept: true,
