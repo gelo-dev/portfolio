@@ -176,3 +176,8 @@ a, button { -webkit-tap-highlight-color: transparent; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .project-card:hover img { transform: none; }
 }
+
+@keyframes redesign-reveal {
+  from { opacity: .75; }
+  to { opacity: 1; }
+}

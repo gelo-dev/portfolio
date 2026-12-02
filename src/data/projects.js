@@ -22,6 +22,8 @@ function projectDesigns(folder, items) {
   })
 }
 
+const lbeRedesignScreens = import.meta.glob('../assets/lbe-site/*.webp', { eager: true, query: '?url', import: 'default' })
+
 export const categories = ['Web Development', 'Graphic Design', 'Email Marketing']
 
 // Completed work appears first. Each slug becomes a case-study URL.
@@ -172,12 +174,30 @@ export const projects = [
     ],
   },
   {
-    slug: 'lbe-lighting', title: 'LBE Lighting', category: categories[2], type: 'Promotional & lifecycle email design',
+    slug: 'lbe-lighting', title: 'LBE Lighting', category: categories[2], type: 'Figma website redesign & email design',
     image: lbeLighting, alt: 'Three LBE Lighting email designs in cream, olive, and gold',
-    description: 'I designed 11 e-commerce emails for LBE Lighting (Light Bulbs Etc.), a retailer of lighting products for the home.',
-    brief: 'Design a pre–Black Friday promotion, a welcome series for first-time shoppers, and follow-up emails for customers who leave items in their carts or place an order.',
+    description: 'I designed a client-approved storefront redesign in Figma and 11 e-commerce emails for LBE Lighting (Light Bulbs Etc.), a home lighting retailer.',
+    brief: 'Redesign how customers browse lighting, view product details, and manage their cart and account. Design email campaigns that support first orders, cart recovery, and seasonal promotions.',
     approach: 'I used warm interior imagery, cream backgrounds, olive accents, and prominent calls to action across the collection. The sale emails use oversized offer lettering, while the welcome and cart emails lead with the offer or message relevant to that step.',
-    deliverables: ['Three pre–Black Friday emails', 'Four cart recovery emails and an order thank-you', 'Three welcome-series emails'],
+    deliverables: ['Eight Figma storefront screens', 'Three pre–Black Friday emails', 'Four cart recovery emails and an order thank-you', 'Three welcome-series emails'],
+    websiteRedesign: {
+      description: 'I built the approved redesign in Figma using reusable components and prototyped animations to show how the storefront would behave. Explore eight design exports covering product discovery, account access, and the shopping cart.',
+      highlights: [
+        { title: 'Reusable components', detail: 'Shared navigation, product cards, buttons, and form controls keep the storefront consistent across screens.' },
+        { title: 'Shopping states', detail: 'Empty and filled mini-cart designs show how the same component adapts as shoppers add products.' },
+        { title: 'Prototype motion', detail: 'I used Figma animations to demonstrate transitions and interactions during design review.' },
+      ],
+      screens: [
+        ['home', 'Home', 4425, 'LBE Lighting homepage with room-based shopping and featured lighting collections'],
+        ['products', 'Product list', 2694, 'Product listing with sidebar filters and a grid of lighting products'],
+        ['product-detail', 'Product detail', 2245, 'Product detail with image gallery, product information, and related items'],
+        ['mini-cart-empty', 'Empty mini cart', 2245, 'Product detail with an empty mini-cart panel'],
+        ['mini-cart-filled', 'Filled mini cart', 2245, 'Product detail with a mini-cart panel showing products and a subtotal'],
+        ['cart', 'Cart page', 1538, 'Shopping cart with item quantities and an order summary'],
+        ['sign-in', 'Sign in', 1485, 'Account sign-in screen with an option to register'],
+        ['register', 'Create account', 1720, 'Account registration form'],
+      ].map(([name, title, height, alt]) => ({ title, height, alt, image: lbeRedesignScreens[`../assets/lbe-site/${name}.webp`] })),
+    },
     additionalDesignGalleries: [
       {
         title: 'Pre–Black Friday sale',

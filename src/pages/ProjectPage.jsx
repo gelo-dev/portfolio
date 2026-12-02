@@ -2,6 +2,7 @@ import { ArrowLeft, ArrowUpRight, FileText } from 'lucide-react'
 import { Link, useParams } from 'react-router'
 import { projects } from '../data/projects'
 import { usePage } from '../hooks/usePage'
+import { WebsiteShowcase } from '../components/WebsiteShowcase'
 import { NotFoundPage } from './NotFoundPage'
 
 export function ProjectPage() {
@@ -59,6 +60,7 @@ function ProjectCaseStudy({ project, next }) {
           </dl>
         </section>
       )}
+      {project.websiteRedesign && <WebsiteShowcase key={project.slug} redesign={project.websiteRedesign} />}
       {galleries.map(({ title, description, previewHeight = 560, files }, index) => (
         <section key={title} className="design-gallery mb-10" aria-labelledby={`design-files-title-${index}`}>
           <h2 id={`design-files-title-${index}`}>{title}</h2>
