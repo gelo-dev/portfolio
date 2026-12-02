@@ -1,3 +1,4 @@
+import magneticMoments from '../assets/magnetic-moments-cover.webp'
 import geloXpress from '../assets/gelo-xpress.svg'
 import littleECreations from '../assets/little-e-creations.svg'
 import growthWizard from '../assets/growthwizard-cover.webp'
@@ -89,6 +90,20 @@ export const projects = [
       ['welcome-offer', '16% off first-order reminder'],
       ['product-help', 'Product help'],
     ]),
+  },
+  {
+    slug: 'magnetic-moments', title: 'Magnetic Moments', category: categories[1], type: 'Presentation design',
+    image: magneticMoments, alt: 'Magnetic Moments presentation cover and two sample slides in navy and rose',
+    pdfUrl: '/project-files/magnetic-moments-presentation.pdf',
+    pdfLabel: 'View presentation PDF',
+    description: 'I designed a 13-slide presentation for Magnetic Moments Photobooth, a South Florida event photo booth service.',
+    brief: 'Help event planners understand the guest experience, compare print formats, and find the setup requirements and package details.',
+    approach: 'I organized the deck around the guest journey, from choosing props and taking photos to receiving prints and sharing digitally. A dark palette, rose accents, and recurring slide headers keep the presentation consistent, while diagrams and callouts make the options easier to scan.',
+    deliverables: [
+      'Branded cover, company introduction, and host profiles',
+      'Guest walkthrough, digital sharing, and 2×6 and 4×6 print layout options',
+      'Magnetic print and keychain highlights, venue setup, add-ons, FAQs, and pricing',
+    ],
   },
   {
     slug: 'stillroom-studio', title: 'Stillroom Studio', category: categories[0], type: 'WordPress website', concept: true,
