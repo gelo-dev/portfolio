@@ -1,3 +1,4 @@
+import kabayanBakeshop from '../assets/kabayan-bakeshop-cover.webp'
 import lbeLighting from '../assets/lbe-lighting-cover.webp'
 import capitalizeCover from '../assets/capitalize-cover.webp'
 import magneticMoments from '../assets/magnetic-moments-cover.webp'
@@ -104,6 +105,24 @@ export const projects = [
           ['most-expensive-button', 'The most expensive button on your website'],
         ]),
       },
+    ],
+  },
+  {
+    slug: 'kabayan-bakeshop', title: 'Kabayan Bakeshop', category: categories[0], type: 'Personal web application',
+    image: kabayanBakeshop, alt: 'Kabayan Bakeshop menu with product categories, bakery items, prices, and an order summary',
+    liveUrl: 'https://kabayans-bakeshop.netlify.app/menu',
+    repoUrl: 'https://github.com/gelo-dev/Kabayan-Bakeshop',
+    description: 'I built a responsive bakery website and interactive menu for Kabayan Bakeshop, a personal project featuring Filipino baked goods.',
+    brief: 'Make it easy to discover breads, pastries, and other baked goods, then build a sample order from the menu.',
+    approach: 'I grouped products into browsable categories and used React Context to keep the order list, quantities, and total in sync. The prototype also includes a bakery gallery, promotions, and a browser-based demo sign-in for browsing the site.',
+    deliverables: ['Responsive bakery storefront', 'Categorized product menu and interactive order list', 'Gallery and promotional sections'],
+    techStack: [
+      { name: 'React, Vite & Tailwind CSS', use: 'React builds the interface, Vite runs the development and build workflow, and Tailwind CSS styles the responsive layouts.' },
+      { name: 'React Router & React Context', use: 'React Router handles page navigation, while React Context shares order state across menu and cart components.' },
+      { name: 'Framer Motion & React Swipeable', use: 'Framer Motion animates page transitions and order interactions, and React Swipeable handles touch gestures in the order panel.' },
+      { name: 'Heroicons & React Hot Toast', use: 'Heroicons provides interface icons, and React Hot Toast gives feedback when shoppers interact with the menu and demo account forms.' },
+      { name: 'Adobe Illustrator & Photoshop', use: 'Design tools listed in the repository for the site’s visual work.' },
+      { name: 'Netlify', use: 'Hosts the public frontend demo.' },
     ],
   },
   {
