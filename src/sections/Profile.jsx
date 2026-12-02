@@ -45,7 +45,7 @@ export function Profile() {
         <div className="experience">
           {experience.map(({ role, context, period, description }) => (
             <Reveal key={role} className="experience-row">
-              <p className="eyebrow">{context} · {period}</p>
+              <p className="eyebrow">{context}{period && ` · ${period}`}</p>
               <h3>{role}</h3><p>{description}</p>
             </Reveal>
           ))}

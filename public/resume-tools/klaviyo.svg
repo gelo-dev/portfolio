@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 154">
+  <rect width="154" height="154" fill="#fff"/>
+  <path d="M43 38h68v50H43z" fill="#161616"/>
+  <path d="m43 88 34-21 34 21z" fill="#fff"/>
+  <text x="77" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#161616">klaviyo</text>
+</svg>
