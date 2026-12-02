@@ -1,3 +1,4 @@
+import lbeLighting from '../assets/lbe-lighting-cover.webp'
 import capitalizeCover from '../assets/capitalize-cover.webp'
 import magneticMoments from '../assets/magnetic-moments-cover.webp'
 import geloXpress from '../assets/gelo-xpress.svg'
@@ -12,7 +13,7 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
-const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations,capitalize,canva-portfolio}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations,capitalize,canva-portfolio,lbe-lighting}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
 
 function projectDesigns(folder, items) {
   return items.map(([name, title]) => {
@@ -118,6 +119,38 @@ export const projects = [
       ['welcome-offer', '16% off first-order reminder'],
       ['product-help', 'Product help'],
     ]),
+  },
+  {
+    slug: 'lbe-lighting', title: 'LBE Lighting', category: categories[2], type: 'Promotional & lifecycle email design',
+    image: lbeLighting, alt: 'Three LBE Lighting email designs in cream, olive, and gold',
+    description: 'I designed 11 e-commerce emails for LBE Lighting (Light Bulbs Etc.), a retailer of lighting products for the home.',
+    brief: 'Design a pre–Black Friday promotion, a welcome series for first-time shoppers, and follow-up emails for customers who leave items in their carts or place an order.',
+    approach: 'I used warm interior imagery, cream backgrounds, olive accents, and prominent calls to action across the collection. The sale emails use oversized offer lettering, while the welcome and cart emails lead with the offer or message relevant to that step.',
+    deliverables: ['Three pre–Black Friday emails', 'Four cart recovery emails and an order thank-you', 'Three welcome-series emails'],
+    additionalDesignGalleries: [
+      {
+        title: 'Pre–Black Friday sale',
+        description: 'A launch, reminder, and last-chance email for a 20% sitewide promotion.',
+        files: projectDesigns('lbe-lighting', [
+          ['sale-launch', 'Sale launch'], ['sale-reminder', 'Sale reminder'], ['sale-final', 'Final sale reminder'],
+        ]),
+      },
+      {
+        title: 'Cart recovery and order thank-you',
+        description: 'The cart sequence starts with a reminder, introduces an 11% offer, then highlights a 16% offer and a final reminder. A separate thank-you design acknowledges the order.',
+        files: projectDesigns('lbe-lighting', [
+          ['cart-1', 'Cart reminder'], ['cart-2', '11% cart offer'], ['cart-3', '16% cart offer'],
+          ['cart-4', 'Final cart reminder'], ['order-thank-you', 'Order thank-you'],
+        ]),
+      },
+      {
+        title: 'Welcome series',
+        description: 'The first email introduces Light Bulbs Etc. with an 11% first-order offer. The next two announce an increase to 16% and remind shoppers before it expires.',
+        files: projectDesigns('lbe-lighting', [
+          ['welcome-1', 'Welcome and first-order offer'], ['welcome-2', 'Increased first-order offer'], ['welcome-3', 'Final welcome reminder'],
+        ]),
+      },
+    ],
   },
   {
     slug: 'magnetic-moments', title: 'Magnetic Moments', category: categories[1], type: 'Presentation design',
