@@ -1,3 +1,4 @@
+import capitalizeCover from '../assets/capitalize-cover.webp'
 import magneticMoments from '../assets/magnetic-moments-cover.webp'
 import geloXpress from '../assets/gelo-xpress.svg'
 import littleECreations from '../assets/little-e-creations.svg'
@@ -11,7 +12,7 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
-const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard,little-e-creations,capitalize}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
 
 function projectDesigns(folder, items) {
   return items.map(([name, title]) => {
@@ -69,22 +70,24 @@ export const projects = [
       ['meta-ad-4', 'Build the system, then scale'],
       ['meta-ad-5', 'Outgrown your marketing agency?'],
     ]),
-    additionalDesignGallery: {
-      title: 'Static ad campaign',
-      description: 'I designed nine square ads across seven concepts to show what happens after someone clicks. I used a junk drawer to illustrate a disorganized CRM, a countdown to show the urgency of lead follow-up, and journey diagrams to trace ad spend through to sales. I made two visual treatments each for the CRM and countdown concepts. The figures shown are part of the creative examples.',
-      previewHeight: 420,
-      files: projectDesigns('growthwizard', [
-        ['ad-spend-journey', 'The ad spend journey'],
-        ['crm-junk-drawer-v1', 'CRM junk drawer · Version 1'],
-        ['crm-junk-drawer-v2', 'CRM junk drawer · Version 2'],
-        ['invisible-customer-journey', 'The invisible customer journey'],
-        ['would-you-hire', 'Would you hire this employee?'],
-        ['cost-per-lead', 'Cost per lead'],
-        ['60-second-lead-v1', 'The 60-second lead · Version 1'],
-        ['60-second-lead-v2', 'The 60-second lead · Version 2'],
-        ['most-expensive-button', 'The most expensive button on your website'],
-      ]),
-    },
+    additionalDesignGalleries: [
+      {
+        title: 'Static ad campaign',
+        description: 'I designed nine square ads across seven concepts to show what happens after someone clicks. I used a junk drawer to illustrate a disorganized CRM, a countdown to show the urgency of lead follow-up, and journey diagrams to trace ad spend through to sales. I made two visual treatments each for the CRM and countdown concepts. The figures shown are part of the creative examples.',
+        previewHeight: 420,
+        files: projectDesigns('growthwizard', [
+          ['ad-spend-journey', 'The ad spend journey'],
+          ['crm-junk-drawer-v1', 'CRM junk drawer · Version 1'],
+          ['crm-junk-drawer-v2', 'CRM junk drawer · Version 2'],
+          ['invisible-customer-journey', 'The invisible customer journey'],
+          ['would-you-hire', 'Would you hire this employee?'],
+          ['cost-per-lead', 'Cost per lead'],
+          ['60-second-lead-v1', 'The 60-second lead · Version 1'],
+          ['60-second-lead-v2', 'The 60-second lead · Version 2'],
+          ['most-expensive-button', 'The most expensive button on your website'],
+        ]),
+      },
+    ],
   },
   {
     slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Lifecycle email design',
@@ -128,6 +131,47 @@ export const projects = [
       'Branded cover, company introduction, and host profiles',
       'Guest walkthrough, digital sharing, and 2×6 and 4×6 print layout options',
       'Magnetic print and keychain highlights, venue setup, add-ons, FAQs, and pricing',
+    ],
+  },
+  {
+    slug: 'capitalize', title: 'Capitalize', category: categories[1], type: 'Paid social ad design',
+    image: capitalizeCover, alt: 'Capitalize ad designs featuring a conversation, a green Meta creative, and a yellow apology ad',
+    liveUrl: 'https://www.capitalize.io/',
+    description: 'I designed three sets of social ad creatives for Capitalize, an AI-powered commercial real estate (CRE) financing platform that helps professionals find relevant lenders, financing options, and deal opportunities.',
+    brief: 'Make Capitalize’s value clear to CRE mortgage brokers, lenders, and originators who spend time researching property owners, investors, and leads.',
+    approach: 'I explored three ways to get the message across: X-style conversations that read like a peer recommendation, type-led Meta ads, and tongue-in-cheek apologies that turn the frustrations of manual prospecting into headlines.',
+    deliverables: ['Four X-style ad designs, including a 9:16 version', 'Two Meta creative color treatments', 'Fourteen apology-themed designs, including two letter treatments'],
+    additionalDesignGalleries: [
+      {
+        title: 'X (Twitter) post ads',
+        description: 'I used a conversation format to frame questions CRE professionals ask while prospecting, including how to find better leads or identify the investor behind a property. The four exports include a vertical 9:16 version.',
+        files: projectDesigns('capitalize', [
+          ['x-post-1', 'Finding the investor behind a property'],
+          ['x-post-2', 'Prospecting for better leads'],
+          ['x-post-3', 'Identifying the investor behind a deal'],
+          ['x-vertical', 'Vertical conversation ad'],
+        ]),
+      },
+      {
+        title: 'Meta creative ads',
+        description: 'I used the headline “Claude for CRE originators” as the focal point and designed light and brand-green versions with the same typographic hierarchy.',
+        files: projectDesigns('capitalize', [
+          ['meta-light', 'Claude for CRE originators · Light'],
+          ['meta-green', 'Claude for CRE originators · Green'],
+        ]),
+      },
+      {
+        title: 'Apologetic Ads',
+        description: 'I used mock apology headlines to call out familiar prospecting frustrations, from looking up property owners by hand to switching between data providers. The set includes six messages in yellow and light treatments, plus two versions of a formal apology letter.',
+        files: projectDesigns('capitalize', [
+          ...['Our apologies', 'We owe you an apology', 'Sorry you found us this late', 'Please accept our apology', 'We apologize in advance', 'Sorry to your other data providers'].flatMap((headline, index) => [
+            [`apology-yellow-${index + 1}`, `${headline} · Yellow`],
+            [`apology-light-${index + 1}`, `${headline} · Light`],
+          ]),
+          ['apology-letter-light', 'Formal apology letter · Light'],
+          ['apology-letter-green', 'Formal apology letter · Green'],
+        ]),
+      },
     ],
   },
   {

@@ -19,7 +19,7 @@ function ProjectCaseStudy({ project, next }) {
       previewHeight: project.designPreviewHeight ?? 560,
       files: project.designFiles,
     },
-    project.additionalDesignGallery,
+    ...(project.additionalDesignGalleries ?? []),
   ].filter((gallery) => gallery?.files?.length)
   return (
     <article className="shell section page-section case-study">
@@ -43,7 +43,7 @@ function ProjectCaseStudy({ project, next }) {
         <section><h2>Approach</h2><p>{project.approach}</p></section>
         <section><h2>Deliverables</h2><ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul></section>
       </div>
-      {galleries.map(({ title, description, previewHeight, files }, index) => (
+      {galleries.map(({ title, description, previewHeight = 560, files }, index) => (
         <section key={title} className="design-gallery mb-10" aria-labelledby={`design-files-title-${index}`}>
           <h2 id={`design-files-title-${index}`}>{title}</h2>
           {description && <p className="mt-3 max-w-3xl leading-relaxed text-muted">{description}</p>}
