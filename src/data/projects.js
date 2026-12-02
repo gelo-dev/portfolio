@@ -1,6 +1,6 @@
 import geloXpress from '../assets/gelo-xpress.svg'
 import littleECreations from '../assets/little-e-creations.svg'
-import growthWizard from '../assets/growthwizard.svg'
+import growthWizard from '../assets/growthwizard-cover.webp'
 import cansAndFans from '../assets/cans-and-fans-email.svg'
 import landscapeLighting from '../assets/landscape-lighting-experts-cover.webp'
 import stillroom from '../assets/stillroom.svg'
@@ -10,12 +10,12 @@ import commonGround from '../assets/common-ground.svg'
 import frameByFrame from '../assets/frame-by-frame.svg'
 import sundaySend from '../assets/sunday-send.svg'
 
-const emailExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
+const projectExports = import.meta.glob('../assets/{cans-and-fans,landscape-lighting-experts,growthwizard}/*.{png,webp}', { eager: true, query: '?url', import: 'default' })
 
-function emailDesigns(folder, items) {
+function projectDesigns(folder, items) {
   return items.map(([name, title]) => {
     const path = `../assets/${folder}/${name}`
-    return { title, url: emailExports[`${path}.png`], preview: emailExports[`${path}.webp`] }
+    return { title, url: projectExports[`${path}.png`], preview: projectExports[`${path}.webp`] }
   })
 }
 
@@ -43,17 +43,26 @@ export const projects = [
     deliverables: ['Figma website design', 'WordPress website'],
   },
   {
-    slug: 'growthwizard', title: 'GrowthWizard', category: categories[0], type: 'WordPress redesign',
-    image: growthWizard, alt: 'GrowthWizard portfolio cover with an ascending arrow illustration',
+    slug: 'growthwizard', title: 'GrowthWizard', category: categories[0], type: 'WordPress redesign & Meta ads',
+    image: growthWizard, alt: 'GrowthWizard website mockup alongside two original Meta ads in navy, cyan, and purple',
     liveUrl: 'https://growthwizard.com/',
-    description: 'A website redesign I created in Figma and implemented in WordPress.',
-    brief: 'Redesign the existing GrowthWizard website.',
-    approach: 'I created the redesign in Figma and built the updated site in WordPress.',
-    deliverables: ['Figma redesign', 'WordPress implementation'],
+    description: 'I redesigned the GrowthWizard website in Figma, built it in WordPress, and created five Meta ad designs for the same brand.',
+    brief: 'Redesign the GrowthWizard website and create Meta ads that communicate the brand’s focus on building systems for growth.',
+    approach: 'I translated the Figma redesign into WordPress. For the ads, I paired bold copy with navy backgrounds, cyan accents, and graphics that illustrate the systems behind growth.',
+    deliverables: ['Figma website redesign', 'WordPress implementation', 'Five square Meta ad designs'],
+    designGalleryTitle: 'Original Meta ad designs',
+    designPreviewHeight: 420,
+    designFiles: projectDesigns('growthwizard', [
+      ['meta-ad-1', 'Build to scale'],
+      ['meta-ad-2', 'System first, growth always — wizard'],
+      ['meta-ad-3', 'System first, growth always — dashboard'],
+      ['meta-ad-4', 'Build the system, then scale'],
+      ['meta-ad-5', 'Outgrown your marketing agency?'],
+    ]),
   },
   {
     slug: 'cans-and-fans', title: 'Cans & Fans', category: categories[2], type: 'Lifecycle email design',
-    designFiles: emailDesigns('cans-and-fans', [
+    designFiles: projectDesigns('cans-and-fans', [
       ['abandoned-cart', 'Abandoned-cart reminder'],
       ['welcome-offer', 'Welcome-offer reminder'],
       ['post-purchase', 'Post-purchase support'],
@@ -75,7 +84,7 @@ export const projects = [
     brief: 'Design messages for shoppers with items in their cart, first-time customers, and customers who need product help.',
     approach: 'Each email gives readers a clear reason to act. The promotional designs lead with the offer, while the product-help email makes it easy to reach out for support.',
     deliverables: ['Cart reminder offering 11% off', 'Final reminder for 16% off a first order', 'Product-help email'],
-    designFiles: emailDesigns('landscape-lighting-experts', [
+    designFiles: projectDesigns('landscape-lighting-experts', [
       ['cart-offer', '11% off cart reminder'],
       ['welcome-offer', '16% off first-order reminder'],
       ['product-help', 'Product help'],

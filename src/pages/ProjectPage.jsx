@@ -37,12 +37,12 @@ function ProjectCaseStudy({ project, next }) {
       </div>
       {project.designFiles?.length > 0 && (
         <section className="design-gallery mb-10" aria-labelledby="design-files-title">
-          <h2 id="design-files-title">Original email designs</h2>
+          <h2 id="design-files-title">{project.designGalleryTitle ?? 'Original email designs'}</h2>
           <ul className="mt-5 grid list-none gap-4 sm:grid-cols-3">
             {project.designFiles.map(({ title, url, preview }) => (
               <li key={title}>
                 <a className="block border border-[#2e2e2e] bg-surface" href={url} target="_blank" rel="noopener noreferrer">
-                  <img className="aspect-[3/4] w-full object-cover object-top" src={preview} width="420" height="560" alt="" loading="lazy" decoding="async" />
+                  <img className="h-auto w-full" src={preview} width="420" height={project.designPreviewHeight ?? 560} alt="" loading="lazy" decoding="async" />
                   <span className="flex items-center justify-between gap-2 p-3 text-sm font-semibold">
                     {title} <ArrowUpRight size={16} aria-hidden="true" />
                     <span className="sr-only"> (view full-size image in a new tab)</span>
