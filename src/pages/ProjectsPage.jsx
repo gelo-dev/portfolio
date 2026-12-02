@@ -4,7 +4,7 @@ import { categories, projects } from '../data/projects'
 import { usePage } from '../hooks/usePage'
 
 export function ProjectsPage() {
-  usePage('Projects — Gelo', 'Explore portfolio work and concepts across web development, graphic design, and email marketing.')
+  usePage('Projects — Gelo', 'Explore portfolio work across web development, graphic design, and email marketing.')
   const [params, setParams] = useSearchParams()
   const category = params.get('category')
   const active = categories.includes(category) ? category : 'All'
@@ -16,7 +16,7 @@ export function ProjectsPage() {
     <section className="shell section page-section">
       <p className="eyebrow section-label"><span /> Portfolio</p>
       <h1 className="page-title">All projects<span className="accent">.</span></h1>
-      <p className="page-intro">Portfolio work and concepts across web development, graphic design, and email marketing.</p>
+      <p className="page-intro">Portfolio work across web development, graphic design, and email marketing.</p>
       <div className="filters flex flex-wrap gap-2" role="group" aria-label="Filter projects">
         {['All', ...categories].map((option) => (
           <button type="button" key={option} aria-pressed={active === option} onClick={() => {

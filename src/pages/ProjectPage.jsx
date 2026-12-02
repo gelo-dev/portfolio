@@ -25,7 +25,7 @@ function ProjectCaseStudy({ project, next }) {
   return (
     <article className="shell section page-section case-study">
       <Link to="/projects" className="text-link"><ArrowLeft size={16} aria-hidden="true" /> All projects</Link>
-      <p className="eyebrow section-label"><span /> {project.category} / {project.type}{project.concept && ' · Concept'}</p>
+      <p className="eyebrow section-label"><span /> {project.category} / {project.type}</p>
       <h1 className="page-title">{project.title}<span className="accent">.</span></h1>
       <p className="page-intro">{project.description}</p>
       {(project.liveUrl || project.repoUrl || project.pdfUrl) && (
