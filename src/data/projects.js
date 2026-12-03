@@ -135,7 +135,7 @@ export const projects = [
       ['post-purchase', 'Post-purchase support'],
     ]),
     image: cansAndFans, alt: 'Illustrated preview of three Cans & Fans emails in a warm neutral palette',
-    description: 'I designed lifecycle emails and a pre–Memorial Day sale campaign for Cans & Fans, a retailer of lighting and fans.',
+    description: 'I designed lifecycle emails and seasonal campaigns for Cans & Fans, a retailer of lighting and fans.',
     brief: 'Support three points in the customer journey: an unfinished cart, a first-order offer about to expire, and an order already on its way.',
     approach: 'I used warm neutrals, lighting imagery, and bold headings to tie the series together. Each design gives readers one primary next step: return to their cart, shop before the offer expires, or contact the team for help.',
     deliverables: [
@@ -143,8 +143,18 @@ export const projects = [
       'Welcome-offer reminder with a discount code and product recommendations',
       'Post-purchase support email with help for product questions and installation',
       'Four pre–Memorial Day promotional emails',
+      'Three Black Friday promotional emails',
     ],
     additionalDesignGalleries: [
+      {
+        title: 'Black Friday sale',
+        description: 'I designed a three-email campaign for an 18% sitewide Black Friday offer. The sequence launches the sale, follows up with a reminder, and closes with a last call that highlights the December 1 deadline. Gold lettering against dark lighting photography makes the offer easy to spot, while a recurring product grid and shopping buttons give readers a clear way to browse.',
+        files: projectDesigns('cans-and-fans', [
+          ['black-friday-1', 'Biggest sale announcement'],
+          ['black-friday-2', '18% sitewide sale reminder'],
+          ['black-friday-3', 'Last call'],
+        ]),
+      },
       {
         title: 'Pre–Memorial Day sale',
         description: 'I designed a four-email sequence for a 15% sitewide lighting and fans promotion. The first two emails announce the early sale and repeat the offer, the third emphasizes the deadline, and the fourth announces a four-day extension through the weekend. I used red and navy headlines, stars, and flag-inspired accents alongside the brand’s warm interior imagery to give the campaign a distinct seasonal look.',
