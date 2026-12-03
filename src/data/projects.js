@@ -21,7 +21,9 @@ const lbeRedesignScreens = import.meta.glob('../assets/lbe-site/*.webp', { eager
 
 export const categories = ['Web Development', 'Graphic Design', 'Email Marketing']
 
-// Completed work appears first. Each slug becomes a case-study URL.
+export const featuredProjectSlugs = ['little-e-creations', 'growthwizard', 'kabayan-bakeshop']
+
+// Each slug becomes a case-study URL.
 export const projects = [
   {
     slug: 'gelo-xpress', title: 'Gelo Xpress', category: categories[0], type: 'E-commerce website',

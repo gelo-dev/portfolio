@@ -30,7 +30,7 @@ Vite prints the development URL. Run `npm run build` to compile the production s
 ## Customize
 
 - Update `src/data/personal.js` with your bio, working email address, LinkedIn profile URL, and résumé URL. The current email and LinkedIn URL are placeholders. Replace `public/resume.html` or point the résumé URL to a PDF in `public`.
-- Edit the projects in `src/data/projects.js`. Each unique slug generates a route at `/projects/:slug`. Change the order to update the selected projects on the home page. Update the image import and descriptive alt text when you replace the artwork.
+- Edit the projects in `src/data/projects.js`. Each unique slug generates a route at `/projects/:slug`. Edit `featuredProjectSlugs` to choose and order the projects on the homepage. Update the image import and descriptive alt text when you replace the artwork.
 - Replace the editable experience and skills in their respective data files. Update the default title, description, and social metadata in `index.html` when rebranding. Case-study metadata is updated client-side.
 - Change color and font tokens in `src/styles.css`. Tailwind v4 uses the CSS theme and Vite plugin, so there is no separate Tailwind config file.
 

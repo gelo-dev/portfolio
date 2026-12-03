@@ -2,7 +2,11 @@ import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router'
 import { ProjectCard } from '../components/ProjectCard'
 import { Reveal } from '../components/Reveal'
-import { projects } from '../data/projects'
+import { featuredProjectSlugs, projects } from '../data/projects'
+
+const featuredProjects = featuredProjectSlugs
+  .map((slug) => projects.find((project) => project.slug === slug))
+  .filter(Boolean)
 
 export function SelectedWork() {
   return (
@@ -15,7 +19,7 @@ export function SelectedWork() {
         <Link className="button button-outline" to="/projects">All projects <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </Reveal>
       <div className="project-grid selected-grid">
-        {projects.slice(0, 3).map((project, index) => (
+        {featuredProjects.map((project, index) => (
           <Reveal key={project.slug} delay={index * 0.065}><ProjectCard project={project} index={index} /></Reveal>
         ))}
       </div>
